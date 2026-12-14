@@ -1,20 +1,35 @@
-# 2026 全球高性价比 VPS 选购指南与实时补货导航
+# 2026 VPS 补货监控与搬瓦工 / DMIT / 三网优化实时库存导航
 
-[![Live Monitor](https://img.shields.io/badge/Live%20Monitor-vpsding.com-6344D6?style=flat-square)](https://vpsding.com/)
-[![IP Purity Lab](https://img.shields.io/badge/32--Source%20IP%20Lab-vpsding.com%2Fip-10B981?style=flat-square)](https://vpsding.com/ip/)
-[![Telegram Channel](https://img.shields.io/badge/Telegram-@vpsding-26A5E4?style=flat-square)](https://t.me/vpsding)
+[![Live Monitor](https://img.shields.io/badge/VPS%E8%A1%A5%E8%B4%A7%E7%9B%91%E6%8E%A7-vpsding.com-6344D6?style=flat-square)](https://vpsding.com/)
+[![IP Purity Lab](https://img.shields.io/badge/32%E6%BA%90%20IP%20%E6%A3%80%E6%B5%8B-vpsding.com%2Fip-10B981?style=flat-square)](https://vpsding.com/ip/)
+[![Telegram Channel](https://img.shields.io/badge/Telegram%E8%A1%A5%E8%B4%A7%E9%A2%91%E9%81%93-@vpsding-26A5E4?style=flat-square)](https://t.me/vpsding)
 
-一份面向中文用户的 **VPS 线路科普、25 家主流商家实时库存查询、免费 32 源 IP 纯净度检测与 Claude / TikTok 选机导航**，持续维护。
-
-- 📡 **全网实时库存监控看板**：[VPS叮 (vpsding.com)](https://vpsding.com/)（每分钟追踪 **25 家主流 VPS 商家 900+ 套餐**官网库存与官方优惠码）
-- 🔔 **秒级补货通知频道**：[Telegram @vpsding](https://t.me/vpsding)（实时播报搬瓦工、DMIT、丽萨、绿云、Vmiss、V.PS、HostDare、野草云等热门款补货）
-- 🌐 **免费 32 源 IP 纯净度与 Claude 分流检测**：[VPS叮 IP 实验室](https://vpsding.com/ip/)（融合 AbuseIPDB + 9 大实时 DNSBL + Scamalytics / ProxyCheck / IP-API / IPQuery / Shodan + 同 `/24` 邻居污染 + Claude 20 域名分流一致性）
-- 🏠 **一键把机场改造成住宅 IP 出口**：[0xkaka/homeport](https://github.com/0xkaka/homeport)（[在线一键生成器](https://0xkaka.github.io/homeport/)） · [0xkaka/home-egress-skill](https://github.com/0xkaka/home-egress-skill)（AI Agent 家宽核验 Skill）
-- 📖 **VPS 与跨境实操博客**：[VPS叮 博客](https://vpsding.com/blog)
+一份面向中文用户的 **VPS 实时补货监控导航、搬瓦工 / DMIT / 绿云 / CN2 GIA / 9929 / CMIN2 线路库存查询、官方优惠码汇总与免费 32 源 IP 纯净度检测手册**，持续维护。
 
 ---
 
-## 一、2026 按线路与核心场景直达
+## 一、2026 实时 VPS 补货监控网站 & Telegram 推送频道汇总
+
+搬瓦工限量版（The Plan / BIGGERBOX / MINIBOX）、DMIT Pro / EB / Wee、V.PS 软银、绿云周年款等热门高性价比套餐经常在几分钟内抢空。以下是实用、免登录的 **VPS 实时库存监控入口与补货推送频道**：
+
+| 监控渠道 / 工具 | 覆盖商家与核心能力 | 更新频率 / 推送方式 | 直达入口 |
+|---|---|---|---|
+| **VPS叮 实时库存看板** | 覆盖 **24 家主流商家 1,000+ 套餐**（搬瓦工 / DMIT / 丽萨 / 绿云 / Vmiss / V.PS / HostDare / 野草云 / RackNerd / CloudCone 等），实时查有货、官方循环优惠码与历史售罄耗时 | 每分钟自动抓取 · 网页免费直查 + Web Push | **[vpsding.com](https://vpsding.com/)** |
+| **VPS叮 Telegram 补货频道** | 搬瓦工、DMIT、V.PS、绿云、Vmiss、丽萨双 ISP、云悠等热门款补货与大促秒级播报 | Telegram 实时推送（无刷屏硬冷却） | **[@vpsding](https://t.me/vpsding)** |
+| **VPS叮 精准订阅机器人** | 按单款套餐 / 商家 / 线路（CN2 GIA / 9929 / CMIN2 / 双 ISP）自选订阅，只在有货时私信提醒 | Telegram Bot 定向提醒 | **[@vpsding_bot](https://t.me/vpsding_bot)** |
+| **全网近 7 天补货热度榜** | 汇总最近 7 天哪些热门机型刚补过货、平均多久售罄，帮你判断抢购节奏 | 实时滚动记录 | **[vpsding.com/restock/](https://vpsding.com/restock/)** |
+| **DMIT 官方公告频道** | DMIT 官方线路公告、新品与补货一手消息 | 官方 Telegram | `@dmitnews` |
+| **搬瓦工官方通知频道** | BandwagonHost 官方限量版上新与维护通知 | 官方 Telegram | `@BandwagonHostNews` |
+
+> 🛡️ **买机后一秒验货（免费 32 源 IP 纯净度 + Claude 检测）**：
+> - 网页完整版（含 20 域名 Claude 分流 & 6 客户端规则）：**[VPS叮 IP 实验室 (vpsding.com/ip/)](https://vpsding.com/ip/)**
+> - 终端一行命令直接测：`curl -sL https://vpsding.com/check` · 开源命令行工具：**[0xkaka/claude-ip-check](https://github.com/0xkaka/claude-ip-check)**
+> - 一键把机场改造成固定住宅 IP 出口（999★）：**[0xkaka/homeport](https://github.com/0xkaka/homeport)**（[在线生成器](https://0xkaka.github.io/homeport/)） · **[0xkaka/home-egress-skill](https://github.com/0xkaka/home-egress-skill)**
+> - VPS 选购与防封实操博客：**[VPS叮 博客](https://vpsding.com/blog)**
+
+---
+
+## 二、2026 按线路与核心场景直达
 
 选购海外 VPS 时，**线路质量与 IP 纯净度远比账面配置重要**。以下是国内三网优化线路与高频场景直达入口：
 
@@ -31,7 +46,7 @@
 
 ---
 
-## 二、25 家主流 VPS 商家实时库存与官方优惠码
+## 三、24 家主流 VPS 商家实时库存与官方优惠码
 
 热门限量款（如搬瓦工限量版、DMIT Pro/EB/Wee、V.PS 软银/CN2 GIA、绿云周年款、丽萨双 ISP）经常在几分钟内售罄，建议先看实时库存与循环优惠码：
 
@@ -74,11 +89,12 @@
 
 ---
 
-## 三、买机前必查：32 源免费 IP 纯净度与 Claude 20 域名分流检测
+## 四、买机前必查：32 源免费 IP 纯净度与 Claude 20 域名分流检测
 
 买 VPS 或住宅代理前，强烈建议先测一遍出口 IP 与 `/24` 网段污染度，避免买到表面“原生家宽”、实际已被黑名单举报几十次的肉鸡高危段：
 
-- 工具入口：**[https://vpsding.com/ip/](https://vpsding.com/ip/)**（免费在线检测，实时联查 32 项情报源，不保存访客查过的 IP）
+- **网页完整版**：**[https://vpsding.com/ip/](https://vpsding.com/ip/)**（免费在线检测，实时联查 32 项情报源，不保存访客查过的 IP）
+- **终端一行命令**：`curl -sL https://vpsding.com/check`（开源深度体检 CLI：**[0xkaka/claude-ip-check](https://github.com/0xkaka/claude-ip-check)**）
 - 核心能力：
   - **多源融合纯净度 0–100 综合评分**：融合 **AbuseIPDB 100% 高危库** + **9 大权威实时 DNSBL**（Barracuda / DroneBL / SpamCop / S5H / JustSpam / PSBL / SEM / UCEPROTECT）+ **Scamalytics / ProxyCheck.io / IP-API / IPQuery.io / StopForumSpam / Shodan InternetDB** 实时交叉验证；
   - **同 `/24` 网段邻居污染度扫描**：秒算同段 256 个 IP 的涉黑比例，识破高污住宅代理池；
@@ -87,8 +103,11 @@
 
 ---
 
-## 四、精选实操教程（持续更新）
+## 五、精选实操教程（持续更新）
 
+- [2026 免费 IP 纯净度检测网站实测横评：VPS叮 vs Ping0 vs CleanIP vs IPFinal vs Scamalytics](https://vpsding.com/blog/articles/ip-purity-check-tools-comparison)
+- [2026 Claude IP 检测与 20 域名分流检测全指南（网页一键测 + 终端命令行）](https://vpsding.com/blog/articles/claude-ip-and-split-routing-check-guide)
+- [2026 VPS 补货监控与实时库存追踪指南：搬瓦工 / DMIT / CN2 GIA 怎么第一时间抢到](https://vpsding.com/blog/articles/vps-restock-monitor-guide-2026)
 - [Claude 20 域名分流规则防封全指南（Clash / Shadowrocket / Surge / Sing-box）](https://vpsding.com/blog/articles/claude-split-routing-rules-anti-ban)
 - [Webshare 静态住宅 IP 购买教程：每月约 $0.7 与 VPS 出口搭配方案](https://vpsding.com/blog/articles/webshare-static-residential-guide)
 - [搬瓦工补货规律和库存现状：哪些套餐随时能买，哪些只能等](https://vpsding.com/blog/articles/bandwagon-stock-2026-11)
