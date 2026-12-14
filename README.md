@@ -1,77 +1,98 @@
 # 2026 全球高性价比 VPS 选购指南与实时补货导航
 
-一份面向中文用户的 **VPS 线路科普、主流商家实时库存查询与免费 IP 纯净度检测** 实用导航，持续更新。
+[![Live Monitor](https://img.shields.io/badge/Live%20Monitor-vpsding.com-6344D6?style=flat-square)](https://vpsding.com/)
+[![IP Purity Lab](https://img.shields.io/badge/32--Source%20IP%20Lab-vpsding.com%2Fip-10B981?style=flat-square)](https://vpsding.com/ip/)
+[![Telegram Channel](https://img.shields.io/badge/Telegram-@vpsding-26A5E4?style=flat-square)](https://t.me/vpsding)
 
-- 📡 **全网实时库存监控看板**：[VPS叮 (vpsding.com)](https://vpsding.com/)（每分钟追踪 19 家主流 VPS 商家 800+ 套餐官网库存）
-- 🔔 **秒级补货通知频道**：[Telegram @vpsding](https://t.me/vpsding)（实时播报搬瓦工、DMIT、绿云、Vmiss、V.PS 等热门款补货与官方动态）
-- 🌐 **免费离线 IP 纯净度检测**：[VPS叮 IP 纯净度与 Claude 出口检测](https://vpsding.com/ip/)（查家宽/机房、原生/广播 IP、WebRTC 泄露与 Claude 可用性）
+一份面向中文用户的 **VPS 线路科普、25 家主流商家实时库存查询、免费 32 源 IP 纯净度检测与 Claude / TikTok 选机导航**，持续维护。
+
+- 📡 **全网实时库存监控看板**：[VPS叮 (vpsding.com)](https://vpsding.com/)（每分钟追踪 **25 家主流 VPS 商家 900+ 套餐**官网库存与官方优惠码）
+- 🔔 **秒级补货通知频道**：[Telegram @vpsding](https://t.me/vpsding)（实时播报搬瓦工、DMIT、丽萨、绿云、Vmiss、V.PS、HostDare、野草云等热门款补货）
+- 🌐 **免费 32 源 IP 纯净度与 Claude 分流检测**：[VPS叮 IP 实验室](https://vpsding.com/ip/)（融合 AbuseIPDB + 9 大实时 DNSBL + Scamalytics / ProxyCheck / IP-API / IPQuery / Shodan + 同 `/24` 邻居污染 + Claude 20 域名分流一致性）
+- 🏠 **一键把机场改造成住宅 IP 出口**：[0xkaka/homeport](https://github.com/0xkaka/homeport)（[在线一键生成器](https://0xkaka.github.io/homeport/)） · [0xkaka/home-egress-skill](https://github.com/0xkaka/home-egress-skill)（AI Agent 家宽核验 Skill）
 - 📖 **VPS 与跨境实操博客**：[VPS叮 博客](https://vpsding.com/blog)
 
 ---
 
-## 一、2026 国内访问主流优化线路速查
+## 一、2026 按线路与核心场景直达
 
-选购海外 VPS 时，**线路质量远比账面配置重要**。以下是国内三网常见优化线路对比：
+选购海外 VPS 时，**线路质量与 IP 纯净度远比账面配置重要**。以下是国内三网优化线路与高频场景直达入口：
 
-| 线路类型 | 运营商归属 | 晚高峰表现 | 适合人群 | 实时有货查询 |
-|---|---|---|---|---|
-| **CN2 GIA** | 中国电信精品网（AS4809） | 极稳、几乎不丢包 | 电信主力、追求极致稳定 | [CN2 GIA 实时库存](https://vpsding.com/cn2-gia/) |
-| **CUII / 9929** | 中国联通精品网（AS9929） | 晚高峰低延迟、性价比高 | 联通主力、三网均衡 | [联通 9929 实时库存](https://vpsding.com/9929/) |
-| **CMIN2** | 中国移动高端精品网（AS58807） | 移动直连极快、波动小 | 移动主力、美西/亚太优化 | [移动 CMIN2 实时库存](https://vpsding.com/cmin2/) |
-| **三网优化** | 电信/联通/移动各自回程优化 | 晚高峰整体优秀 | 不固定网络环境的通用选择 | [三网优化专题](https://vpsding.com/sanwang/) |
-| **月付 $5 以内便宜款** | 国际普通线路 / 入门特惠 | 适合建站、挂机、测试 | 预算有限、入门练手 | [便宜 VPS 实时库存](https://vpsding.com/cheap/) |
+| 线路 / 场景 | 核心特点 | 适合人群 | 实时有货入口 |
+|---|---|---|---|
+| **CN2 GIA** | 中国电信精品网（AS4809），晚高峰极稳 | 电信主力、追求极致低丢包 | [CN2 GIA 实时库存](https://vpsding.com/cn2-gia/) |
+| **CUII / 9929** | 中国联通精品网（AS9929），三网均衡高性价比 | 联通主力、兼顾三网速度 | [联通 9929 实时库存](https://vpsding.com/9929/) |
+| **CMIN2** | 中国移动高端精品网（AS58807），移动直连极快 | 移动主力、美西/亚太优化 | [移动 CMIN2 实时库存](https://vpsding.com/cmin2/) |
+| **三网优化** | 电信 / 联通 / 移动各自回程优化 | 不固定网络环境的通用主力 | [三网优化专题](https://vpsding.com/sanwang/) |
+| **双 ISP 原生家宽** | 原生住宅 ISP 属性，极低风控评分 | AI、社媒、跨境电商、养号 | [双 ISP 住宅 VPS 汇总](https://vpsding.com/isp/) |
+| **Claude 专用 VPS** | 自动排除香港/CN，精选支持地区纯净节点 | Claude 网页版 / API / Claude Code | [Claude VPS 推荐](https://vpsding.com/claude-vps/) |
+| **TikTok 运营 VPS** | 按美/英/日/台/新/越/菲/德/韩 9 国分组 | TikTok 直播、短视频矩阵 | [TikTok VPS 推荐](https://vpsding.com/tiktok-vps/) |
+| **月付 $5 以内便宜款** | 高性价比年付/特惠入门机 | 建站、挂机、备用节点、新手练手 | [便宜 VPS 实时库存](https://vpsding.com/cheap/) |
 
 ---
 
-## 二、主流 VPS 商家实时库存与补货入口
+## 二、25 家主流 VPS 商家实时库存与官方优惠码
 
-热门限量款（如搬瓦工限量版、DMIT Pro/EB/Wee、V.PS 软银/CN2 GIA、绿云周年款）经常在几分钟内售罄，建议先查当前实时库存再决定是否蹲守：
+热门限量款（如搬瓦工限量版、DMIT Pro/EB/Wee、V.PS 软银/CN2 GIA、绿云周年款、丽萨双 ISP）经常在几分钟内售罄，建议先看实时库存与循环优惠码：
 
-### 热门高端 / 精品线路商家
-| 商家 | 主打机房与线路 | 实时库存与补货监控 |
+### 1. 高端精品优化线路
+| 商家 | 主打机房与线路 | 实时库存与监控 |
 |---|---|---|
-| **搬瓦工 (BandwagonHost)** | 美西 DC6/DC9 CN2 GIA、日本软银、香港、荷兰 | [搬瓦工实时库存](https://vpsding.com/bandwagon/) |
+| **搬瓦工 (BandwagonHost)** | 美西 DC6/DC9 CN2 GIA、日本软银/大阪、香港、荷兰 | [搬瓦工实时库存](https://vpsding.com/bandwagon/) |
 | **DMIT** | 美西 Pro (CN2 GIA) / EB (CMIN2)、香港、日本 | [DMIT 实时库存与补货通知](https://vpsding.com/dmit/) |
 | **V.PS** | 日本软银/IIJ、香港、美西 CN2 GIA、德国/荷兰 9929 | [V.PS 实时库存](https://vpsding.com/vps/) |
 | **Vmiss** | 香港、日本、美西 CN2 GIA / 9929 / CMIN2 | [Vmiss 实时库存](https://vpsding.com/vmiss/) |
 | **ZGO** | 洛杉矶三网优化、德国 9929、日本/香港 | [ZGO 实时库存](https://vpsding.com/zgo/) |
 | **GoMami** | 洛杉矶精品优化线路、亚太高端节点 | [GoMami 实时库存](https://vpsding.com/gomami/) |
+| **SaltyFish (咸鱼云)** | 美西/德国/荷兰三网优化精品线路 | [SaltyFish 实时库存](https://vpsding.com/saltyfish/) |
 
-### 高性价比 / 特色家宽 / 入门特价商家
-| 商家 | 特点 | 实时库存与补货监控 |
+### 2. 双 ISP 家宽 / 原生 IP 特色商家
+| 商家 | 特点 | 实时库存与监控 |
 |---|---|---|
+| **丽萨主机 (LisaHost)** | 美/英/新/日/港/台/德双 ISP 原生住宅 IP | [丽萨主机实时库存](https://vpsding.com/lisahost/) |
+| **六六云 (666Clouds)** | 美/英/日/港/德原生双 ISP 与优化线路 | [六六云实时库存](https://vpsding.com/666clouds/) |
+| **索隆云 (ZoroCloud)** | 美/英/日/港/德原生住宅与三网优化 | [索隆云实时库存](https://vpsding.com/zorocloud/) |
+| **BageVM** | 美国/香港/日本/新加坡纯净 IP 与优化机房 | [BageVM 实时库存](https://vpsding.com/bagevm/) |
+
+### 3. 高性价比三网优化与入门特价商家
+| 商家 | 特点 | 实时库存与监控 |
+|---|---|---|
+| **云悠 (YunYoo)** | 香港/日本/美国/德国高性价比优化小鸡 | [云悠实时库存](https://vpsding.com/yunyoo/) |
 | **绿云 (GreenCloud)** | 日本/新加坡/香港/美欧大盘鸡与周年特价款 | [绿云实时库存](https://vpsding.com/greencloud/) |
-| **丽萨主机 (LisaHost)** | 美/英/新/日双 ISP 原生住宅 IP | [丽萨主机实时库存](https://vpsding.com/lisahost/) |
+| **HostDare** | 洛杉矶 CN2 GIA (CSSD) / 普通高性价比年付老牌 | [HostDare 实时库存](https://vpsding.com/hostdare/) |
+| **野草云 (YeCaoYun)** | 香港/美国老牌三网优化特惠年付 | [野草云实时库存](https://vpsding.com/yecaoyun/) |
+| **PanStar (派大星)** | 香港/日本/英国/美国多地区优化与入门款 | [PanStar 实时库存](https://vpsding.com/panstar/) |
+| **闪盾 (ShanDun)** | 英国/香港等特色优化线路 | [闪盾实时库存](https://vpsding.com/shandun/) |
 | **RackNerd** | 年付十几美元起、续费同价经典入门款 | [RackNerd 实时库存](https://vpsding.com/racknerd/) |
 | **CloudCone** | 洛杉矶 MC 机房、高频闪购特价机 | [CloudCone 实时库存](https://vpsding.com/cloudcone/) |
-| **PanStar (派大星)** | 香港/日本多地区优化与高性价比入门款 | [PanStar 实时库存](https://vpsding.com/panstar/) |
-| **闪盾 (ShanDun)** | 英国/香港等特色优化线路 | [闪盾实时库存](https://vpsding.com/shandun/) |
+| **HHost / DediRock / VMRack / AndNode / ColoCrossing** | 美西/亚太特惠与优化线路补充 | [全网 25 家实时筛选](https://vpsding.com/) |
 
 - 📊 按地区筛选：[美国 VPS](https://vpsding.com/us/) · [香港 VPS](https://vpsding.com/hk/) · [日本 VPS](https://vpsding.com/jp/) · [新加坡 VPS](https://vpsding.com/sg/)
-- ⏱️ 查看近 7 天全网补货时间线与售罄耗时：[最近 7 天补货记录](https://vpsding.com/restock/)
-- 🔥 大促活动实时汇总：[2026 黑五 VPS 优惠与优惠码](https://vpsding.com/black-friday-2026/)
+- 🏷️ 官方优惠码实时汇总：[VPS 优惠码大全](https://vpsding.com/coupons/)
+- ⚖️ 深度对比决策：[搬瓦工 vs DMIT](https://vpsding.com/vs/bandwagon-vs-dmit/) · [丽萨主机 vs 六六云](https://vpsding.com/vs/lisahost-vs-666clouds/) · [双 ISP VPS vs 静态住宅代理](https://vpsding.com/vs/isp-vps-vs-proxy/) · [CN2 GIA vs CMIN2 vs 9929](https://vpsding.com/vs/cn2-gia-vs-cmin2-vs-9929/)
+- ⏱️ 补货与大促：[近 7 天全网补货记录](https://vpsding.com/restock/) · [2026 圣诞 VPS 促销汇总](https://vpsding.com/christmas-2026/) · [2026 黑五专题](https://vpsding.com/black-friday-2026/)
 
 ---
 
-## 三、买机前必查：IP 纯净度与 Claude 可用性检测
+## 三、买机前必查：32 源免费 IP 纯净度与 Claude 20 域名分流检测
 
-买 VPS 或配置住宅 IP 出口前，建议先拿商家的测试 IP 测一遍纯净度，避免买到高风控机房段或广播 IP：
+买 VPS 或住宅代理前，强烈建议先测一遍出口 IP 与 `/24` 网段污染度，避免买到表面“原生家宽”、实际已被黑名单举报几十次的肉鸡高危段：
 
-- 工具入口：**[https://vpsding.com/ip/](https://vpsding.com/ip/)**（纯离线数据库检测，不保存访客 IP）
-- 支持检测：
-  - **IP 纯净度评分（0–100 分）** 与风险原因拆解
-  - **机房 IP vs 家宽/运营商 IP**（基于 DB-IP + iptoasn + PeeringDB）
-  - **原生 IP vs 广播 IP**（对比五大 RIR 注册国家与实际定位国家）
-  - **Claude 出口 IP 专项检测**（支持分流节点粘贴 `claude.ai/cdn-cgi/trace` 自动评估地区支持与风控风险）
-  - **浏览器 WebRTC 泄露与时区一致性检测**
+- 工具入口：**[https://vpsding.com/ip/](https://vpsding.com/ip/)**（免费在线检测，实时联查 32 项情报源，不保存访客查过的 IP）
+- 核心能力：
+  - **多源融合纯净度 0–100 综合评分**：融合 **AbuseIPDB 100% 高危库** + **9 大权威实时 DNSBL**（Barracuda / DroneBL / SpamCop / S5H / JustSpam / PSBL / SEM / UCEPROTECT）+ **Scamalytics / ProxyCheck.io / IP-API / IPQuery.io / StopForumSpam / Shodan InternetDB** 实时交叉验证；
+  - **同 `/24` 网段邻居污染度扫描**：秒算同段 256 个 IP 的涉黑比例，识破高污住宅代理池；
+  - **Claude 三路出口 + 20 域名分流一致性检测**：一键查出 `claude.ai`、`api.anthropic.com`、`hcaptcha.com`、`challenges.cloudflare.com` 等有无漏分流，并生成 Clash / Mihomo / Shadowrocket / Surge / Loon / Sing-box 规则；
+  - **原生/广播 IP、家宽/机房、BGP Tier 1 拓扑、RDAP、时区与 WebRTC 泄露探测**。
 
 ---
 
 ## 四、精选实操教程（持续更新）
 
+- [Claude 20 域名分流规则防封全指南（Clash / Shadowrocket / Surge / Sing-box）](https://vpsding.com/blog/articles/claude-split-routing-rules-anti-ban)
+- [Webshare 静态住宅 IP 购买教程：每月约 $0.7 与 VPS 出口搭配方案](https://vpsding.com/blog/articles/webshare-static-residential-guide)
 - [搬瓦工补货规律和库存现状：哪些套餐随时能买，哪些只能等](https://vpsding.com/blog/articles/bandwagon-stock-2026-11)
 - [2026 黑五 VPS 选购指南：线路、续费价格和库存怎么看](https://vpsding.com/blog/articles/black-friday-vps-2026-guide)
-- [Webshare 静态住宅 IP 购买教程：每月约 $0.7 与 VPS 出口搭配方案](https://vpsding.com/blog/articles/webshare-static-residential-guide)
 - [iFAST 英国银行账户开户攻略（2026 实测）：大陆护照免费线上申请](https://vpsding.com/blog/articles/ifast-uk-account-guide)
 - [Muse 注册教程（2026 实测）：批量注册与解除白名单完整步骤](https://vpsding.com/blog/articles/muse-batch-register-whitelist-guide)
 - [Muse 被封号怎么救？解封复活全流程（原有额外额度完好保留）](https://vpsding.com/blog/articles/muse-banned-account-recovery-guide)
