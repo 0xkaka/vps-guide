@@ -105,6 +105,7 @@
 
 ## 五、精选实操教程（持续更新）
 
+- [2026 CFPilot + Cloudflare Pages 免费节点零基础搭建攻略（含优选 IP、DNSHE 免费域名与 VPS 落地解锁）](https://github.com/0xkaka/Cfpilot-guide)
 - [2026 免费 IP 纯净度检测网站实测横评：VPS叮 vs Ping0 vs CleanIP vs IPFinal vs Scamalytics](https://vpsding.com/blog/articles/ip-purity-check-tools-comparison)
 - [2026 Claude IP 检测与 20 域名分流检测全指南（网页一键测 + 终端命令行）](https://vpsding.com/blog/articles/claude-ip-and-split-routing-check-guide)
 - [2026 VPS 补货监控与实时库存追踪指南：搬瓦工 / DMIT / CN2 GIA 怎么第一时间抢到](https://vpsding.com/blog/articles/vps-restock-monitor-guide-2026)
