@@ -3,8 +3,20 @@
   "name": "com.vpsding/vpsding-mcp",
   "title": "VPSding — Live VPS Stock, Coupons & IP Purity MCP",
   "description": "Live VPS stock monitor (24+ providers), promo codes, restock timeline & 32-source IP purity check.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://vpsding.com/",
+  "icons": [
+    {
+      "src": "https://vpsding.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://vpsding.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/0xkaka/vps-guide",
     "source": "github"
