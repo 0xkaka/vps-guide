@@ -21,6 +21,11 @@
 | **DMIT 官方公告频道** | DMIT 官方线路公告、新品与补货一手消息 | 官方 Telegram | `@dmitnews` |
 | **搬瓦工官方通知频道** | BandwagonHost 官方限量版上新与维护通知 | 官方 Telegram | `@BandwagonHostNews` |
 
+> 🤖 **AI 助手直连 MCP Server（免登录只读 · Streamable HTTP）**：
+> - **Endpoint**：`https://vpsding.com/mcp`（无需 OAuth / API Key，支持 ChatGPT、Gemini Developer Mode、Claude Code、Cursor 直接添加）
+> - **Claude Code 一行接入**：`claude mcp add --transport http vpsding https://vpsding.com/mcp`
+> - **内置 4 个只读工具**：`search_vps_stock`（按商家/地区/线路/月价查实时库存） · `get_vps_coupons`（查官方有效优惠码） · `get_recent_restocks`（近 7 天补货时间线） · `check_ip_purity`（32 源 IP 纯净度与 Claude 风险检测）
+
 > 🛡️ **买机后一秒验货（免费 32 源 IP 纯净度 + Claude 检测）**：
 > - 网页完整版（含 20 域名 Claude 分流 & 6 客户端规则）：**[VPS叮 IP 实验室 (vpsding.com/ip/)](https://vpsding.com/ip/)**
 > - 终端一行命令直接测：`curl -sL https://vpsding.com/check` · 开源命令行工具：**[0xkaka/claude-ip-check](https://github.com/0xkaka/claude-ip-check)**
