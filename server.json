@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.0xkaka/vpsding-mcp",
-  "title": "VPS叮 (VPSding) — Live VPS Stock, Coupons & 32-Source IP Purity MCP",
-  "description": "Public read-only MCP server for real-time VPS stock monitoring across 24+ providers (BandwagonHost, DMIT, LisaHost, GreenCloud, Vmiss, V.PS, RackNerd, CloudCone), verified official coupons, 7-day restock timeline, and 32-source IP purity & Claude risk checks.",
+  "name": "com.vpsding/vpsding-mcp",
+  "title": "VPSding — Live VPS Stock, Coupons & IP Purity MCP",
+  "description": "Live VPS stock monitor (24+ providers), promo codes, restock timeline & 32-source IP purity check.",
   "version": "1.0.0",
   "websiteUrl": "https://vpsding.com/",
   "repository": {
