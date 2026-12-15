@@ -2,6 +2,7 @@
 
 [![Live Monitor](https://img.shields.io/badge/VPS%E8%A1%A5%E8%B4%A7%E7%9B%91%E6%8E%A7-vpsding.com-6344D6?style=flat-square)](https://vpsding.com/)
 [![IP Purity Lab](https://img.shields.io/badge/32%E6%BA%90%20IP%20%E6%A3%80%E6%B5%8B-vpsding.com%2Fip-10B981?style=flat-square)](https://vpsding.com/ip/)
+[![New VPS AI Setup](https://img.shields.io/badge/%E6%96%B0%E6%9C%BAAI%E5%8A%A0%E5%9B%BA%E6%8F%90%E7%A4%BA%E8%AF%8D-vpsding.com%2Finit-7C5EF0?style=flat-square)](https://vpsding.com/init/)
 [![Telegram Channel](https://img.shields.io/badge/Telegram%E8%A1%A5%E8%B4%A7%E9%A2%91%E9%81%93-@vpsding-26A5E4?style=flat-square)](https://t.me/vpsding)
 
 一份面向中文用户的 **VPS 实时补货监控导航、搬瓦工 / DMIT / 绿云 / CN2 GIA / 9929 / CMIN2 线路库存查询、官方优惠码汇总与免费 32 源 IP 纯净度检测手册**，持续维护。
@@ -26,7 +27,8 @@
 > - **Claude Code 一行接入**：`claude mcp add --transport http vpsding https://vpsding.com/mcp`
 > - **内置 4 个只读工具**：`search_vps_stock`（按商家/地区/线路/月价查实时库存） · `get_vps_coupons`（查官方有效优惠码） · `get_recent_restocks`（近 7 天补货时间线） · `check_ip_purity`（32 源 IP 纯净度与 Claude 风险检测）
 
-> 🛡️ **买机后一秒验货（免费 32 源 IP 纯净度 + Claude 检测）**：
+> 🛡️ **买机后一秒验货 & 新鸡安全加固（免费免登录）**：
+> - 新 VPS 到手 AI 一键加固与优化提示词（免填 IP/密码，22 项防锁死 SSH / BBR+FQ / ZRAM / 防爆盘）：**[VPS叮 新机初始化 (vpsding.com/init/)](https://vpsding.com/init/)** · [22 项防坑详解教程](https://vpsding.com/blog/articles/new-vps-security-hardening-bbr-ai-prompt-guide)
 > - 网页完整版（含 20 域名 Claude 分流 & 6 客户端规则）：**[VPS叮 IP 实验室 (vpsding.com/ip/)](https://vpsding.com/ip/)**
 > - 终端一行命令直接测：`curl -sL https://vpsding.com/check` · 开源命令行工具：**[0xkaka/claude-ip-check](https://github.com/0xkaka/claude-ip-check)**
 > - 一键把机场改造成固定住宅 IP 出口（999★）：**[0xkaka/homeport](https://github.com/0xkaka/homeport)**（[在线生成器](https://0xkaka.github.io/homeport/)） · **[0xkaka/home-egress-skill](https://github.com/0xkaka/home-egress-skill)**
