@@ -15,7 +15,7 @@
 | 监控渠道 / 工具 | 覆盖商家与核心能力 | 更新频率 / 推送方式 | 直达入口 |
 |---|---|---|---|
 | **VPS叮 实时库存看板** | 覆盖 **24 家主流商家 1,000+ 套餐**（搬瓦工 / DMIT / 丽萨 / 绿云 / Vmiss / V.PS / HostDare / 野草云 / RackNerd / CloudCone 等），实时查有货、官方循环优惠码与历史售罄耗时 | 每分钟自动抓取 · 网页免费直查 + Web Push | **[vpsding.com](https://vpsding.com/)** |
-| **VPS叮 Telegram 补货频道** | 搬瓦工、DMIT、V.PS、绿云、Vmiss、丽萨双 ISP、云悠等热门款补货与大促秒级播报 | Telegram 实时推送（无刷屏硬冷却） | **[@vpsding](https://t.me/vpsding)** |
+| **VPS补货通知 \| vpsding.com** | 搬瓦工(Bandwagon)、DMIT、V.PS、绿云、Vmiss、ZGO、丽萨双 ISP、六六云、云悠等 24 家热门款秒级播报（近 3,000 人订阅） | Telegram 实时推送（无刷屏硬冷却） | **[@vpsding](https://t.me/vpsding)** · [网页实时预览](https://t.me/s/vpsding) |
 | **VPS叮 精准订阅机器人** | 按单款套餐 / 商家 / 线路（CN2 GIA / 9929 / CMIN2 / 双 ISP）自选订阅，只在有货时私信提醒 | Telegram Bot 定向提醒 | **[@vpsding_bot](https://t.me/vpsding_bot)** |
 | **全网近 7 天补货热度榜** | 汇总最近 7 天哪些热门机型刚补过货、平均多久售罄，帮你判断抢购节奏 | 实时滚动记录 | **[vpsding.com/restock/](https://vpsding.com/restock/)** |
 | **DMIT 官方公告频道** | DMIT 官方线路公告、新品与补货一手消息 | 官方 Telegram | `@dmitnews` |
