@@ -20,7 +20,7 @@
 | **25 家官方优惠码清单（含搬瓦工失效核验）** | 16 枚实测循环/活动码 + 18 家直降规律（Markdown + JSON） | [data/coupons-2026.md](data/coupons-2026.md) · [JSON](data/coupons-2026.json) | [vpsding.com/coupons/](https://vpsding.com/coupons/) |
 | **近 7 天热门补货时间线** | 最新 25 条实测补货记录与当前有货状态 | [data/recent-restocks.md](data/recent-restocks.md) | [vpsding.com/restock/](https://vpsding.com/restock/) |
 | **📈 2026 年 12 月一手行业数据月报** | 基于 1,008 款套餐 · 8,900 条订阅 · 12,823 次 IP 纯净度与 3,518 次 Claude 分流泄漏实测 | [reports/2026-12-vps-market-report.md](reports/2026-12-vps-market-report.md) | [博客原文](https://vpsding.com/blog/articles/2026-12-overseas-vps-market-restock-data-report) |
-| **🆓 2026 免费 VPS 大全与已停服避坑榜** | 核验 Oracle 2C12G / AWS $200 / GCP / 免卡容器 / 学生券 + 曝光 ClawCloud Run 停服与 DO 学生包下线 | [reports/2026-free-vps-guide.md](reports/2026-free-vps-guide.md) | [博客原文](https://vpsding.com/blog/articles/2026-free-vps-guide-and-pitfalls) |
+| **🆓 2026 免费 VPS 大全与已停服避坑榜** | 核验 Oracle 2C12G / AWS $200 / GCP / 免卡容器 / 学生券 + 曝光 ClawCloud Run 停服与 DO 学生包下线 | [reports/2026-free-vps-guide.md](reports/2026-free-vps-guide.md) | [交互教程大全](https://vpsding.com/free-vps/) |
 <!-- AUTO:LIVE_SNAPSHOT:END -->
 
 ---
