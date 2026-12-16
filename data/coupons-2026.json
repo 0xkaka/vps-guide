@@ -1,0 +1,113 @@
+{
+  "source": "VPS叮 (https://vpsding.com/coupons/)",
+  "mcp_endpoint": "https://vpsding.com/mcp",
+  "updated_date": "2026-12-16",
+  "active_code_count": 16,
+  "expired_warnings": [
+    {
+      "merchant": "搬瓦工 BandwagonHost",
+      "code": "BWHCGLUKKB",
+      "status": "expired_in_2026",
+      "note": "老牌 6.77% 循环码已于 2026 年结账失效，目前官网无长期公开通用码，请以年付折扣与限量版补货为主。",
+      "url": "https://vpsding.com/bandwagon/"
+    }
+  ],
+  "coupons": [
+    {
+      "merchant": "Vmiss",
+      "code": "INTL20%OFF",
+      "note": "CN.HK.INTL 系列专享 8 折（长期/循环）",
+      "url": "https://vpsding.com/vmiss/"
+    },
+    {
+      "merchant": "Vmiss",
+      "code": "DS20%OFF",
+      "note": "独立服务器专享 8 折（长期/循环）",
+      "url": "https://vpsding.com/vmiss/"
+    },
+    {
+      "merchant": "Vmiss",
+      "code": "10%OFF",
+      "note": "全场通用 9 折（长期/循环）",
+      "url": "https://vpsding.com/vmiss/"
+    },
+    {
+      "merchant": "PanStar",
+      "code": "USPre75DC2",
+      "note": "LAX Premium DC2 7.5 折循环，不限周期；限量，需先领取，领取后 3 天内有效（长期/循环）",
+      "url": "https://vpsding.com/panstar/"
+    },
+    {
+      "merchant": "PanStar",
+      "code": "USPre80DC2",
+      "note": "LAX Premium DC2 8 折循环，不限周期；限量，需先领取，领取后 3 天内有效（长期/循环）",
+      "url": "https://vpsding.com/panstar/"
+    },
+    {
+      "merchant": "ZoroCloud",
+      "code": "ZORO",
+      "note": "云服务器月付循环 9 折（续费同价）（长期/循环）",
+      "url": "https://vpsding.com/zorocloud/"
+    },
+    {
+      "merchant": "ZoroCloud",
+      "code": "ZOROQuarter",
+      "note": "云服务器季付循环 8.5 折（续费同价）（长期/循环）",
+      "url": "https://vpsding.com/zorocloud/"
+    },
+    {
+      "merchant": "ZoroCloud",
+      "code": "ZOROYear",
+      "note": "云服务器年付循环 7.5 折（续费同价）（长期/循环）",
+      "url": "https://vpsding.com/zorocloud/"
+    },
+    {
+      "merchant": "六六云 666Clouds",
+      "code": "month10off",
+      "note": "常规月付循环 9 折（续费同价，特价款除外）（长期/循环）",
+      "url": "https://vpsding.com/666clouds/"
+    },
+    {
+      "merchant": "六六云 666Clouds",
+      "code": "year30off",
+      "note": "常规年付循环 7 折（续费同价，特价款除外）（长期/循环）",
+      "url": "https://vpsding.com/666clouds/"
+    },
+    {
+      "merchant": "丽萨主机双ISP",
+      "code": "TS-CBP205DQJE",
+      "note": "全场 9 折循环优惠（续费同价）（长期/循环）",
+      "url": "https://vpsding.com/lisahost/"
+    },
+    {
+      "merchant": "HostDare",
+      "code": "XW4JNQQJ8L",
+      "note": "洛杉矶 CN2 GIA / 9929 / CMIN2（CSSD/CKVM/CAMD）年付 8 折循环优惠（长期/循环）",
+      "url": "https://vpsding.com/hostdare/"
+    },
+    {
+      "merchant": "HostDare",
+      "code": "XY604XMHXK",
+      "note": "洛杉矶常规/AMD NVMe（ASSD/SSD/HDD）年付 7.5 折循环优惠（长期/循环）",
+      "url": "https://vpsding.com/hostdare/"
+    },
+    {
+      "merchant": "HostDare",
+      "code": "WWP2OEG8IM",
+      "note": "日本东京 NVMe（NKVM）9 折循环优惠（长期/循环）",
+      "url": "https://vpsding.com/hostdare/"
+    },
+    {
+      "merchant": "HostDare",
+      "code": "QQKF3H319D",
+      "note": "保加利亚 NVMe（BGSSD）9 折循环优惠（长期/循环）",
+      "url": "https://vpsding.com/hostdare/"
+    },
+    {
+      "merchant": "野草云 YeCaoYun",
+      "code": "26VPSFIRSTYEAR20",
+      "note": "香港/美国常规 VPS 新购首年 8 折（每账号限 1 次）（长期/循环）",
+      "url": "https://vpsding.com/yecaoyun/"
+    }
+  ]
+}

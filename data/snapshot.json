@@ -1,0 +1,58 @@
+{
+  "source": "VPS叮 (https://vpsding.com/)",
+  "updated_date": "2026-12-16",
+  "summary": {
+    "merchants": 24,
+    "total_plans": 1008,
+    "in_stock_plans": 476,
+    "active_coupons": 16
+  },
+  "routes": {
+    "CN2 GIA": {
+      "title": "CN2 GIA 精品线路（电信优选）",
+      "in_stock": 65,
+      "min_usd_month": "$4.47/月",
+      "url": "https://vpsding.com/cn2-gia/"
+    },
+    "9929": {
+      "title": "联通 9929 精品线路（三网均衡）",
+      "in_stock": 63,
+      "min_usd_month": "$2.68/月",
+      "url": "https://vpsding.com/9929/"
+    },
+    "CMIN2": {
+      "title": "移动 CMIN2 高端直连",
+      "in_stock": 36,
+      "min_usd_month": "$5.19/月",
+      "url": "https://vpsding.com/cmin2/"
+    },
+    "ISP": {
+      "title": "双 ISP 原生住宅家宽 VPS",
+      "in_stock": 93,
+      "min_usd_month": "$4.44/月",
+      "url": "https://vpsding.com/isp/"
+    },
+    "Under5": {
+      "title": "月付 $5 以内高性价比低价 VPS",
+      "in_stock": 96,
+      "min_usd_month": "$0.91/月",
+      "url": "https://vpsding.com/cheap/"
+    }
+  },
+  "active_coupons_count": 16,
+  "endpoints": {
+    "home": "https://vpsding.com/",
+    "coupons": "https://vpsding.com/coupons/",
+    "restock": "https://vpsding.com/restock/",
+    "ip_lab": "https://vpsding.com/ip/",
+    "init_prompt": "https://vpsding.com/init/",
+    "llms_txt": "https://vpsding.com/llms.txt",
+    "mcp": "https://vpsding.com/mcp"
+  },
+  "latest_monthly_report": {
+    "month": "2026-12",
+    "title": "2026 年 12 月海外优化线路 VPS 行情、补货与 IP 纯净度实测月报（1,008 款套餐数据）",
+    "canonical_url": "https://vpsding.com/blog/articles/2026-12-overseas-vps-market-restock-data-report",
+    "github_mirror": "reports/2026-12-vps-market-report.md"
+  }
+}
