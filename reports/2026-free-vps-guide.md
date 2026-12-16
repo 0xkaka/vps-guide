@@ -1,6 +1,6 @@
-# 2026 免费 VPS 大全与避坑实测（永久免费 / 免信用卡 / 学生算力 + 已停服名单）
+# 2026 免费服务器 / 免费 VPS 大全与避坑实测（19 家永久免费云服务器 + 已停服名单）
 
-> **原文链接（Canonical）**：https://vpsding.com/blog/articles/2026-free-vps-guide-and-pitfalls  
+> **交互总页与 12 篇分步教程（Canonical）**：https://vpsding.com/free-vps/  
 > **核验日期**：2026-12-16 ｜ **整理维护**：[VPS叮（vpsding.com）](https://vpsding.com/)
 
 ![2026 免费 VPS 大全与已停服/缩水避坑实测](https://vpsding.com/blog/static/images/2026-free-vps-guide-cover.png)
