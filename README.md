@@ -4,6 +4,7 @@
 [![IP Purity Lab](https://img.shields.io/badge/32%E6%BA%90%20IP%20%E6%A3%80%E6%B5%8B-vpsding.com%2Fip-10B981?style=flat-square)](https://vpsding.com/ip/)
 [![New VPS AI Setup](https://img.shields.io/badge/%E6%96%B0%E6%9C%BAAI%E5%8A%A0%E5%9B%BA%E6%8F%90%E7%A4%BA%E8%AF%8D-vpsding.com%2Finit-7C5EF0?style=flat-square)](https://vpsding.com/init/)
 [![Telegram Channel](https://img.shields.io/badge/Telegram%E8%A1%A5%E8%B4%A7%E9%A2%91%E9%81%93-@vpsding-26A5E4?style=flat-square)](https://t.me/vpsding)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/0xkaka/vps-guide)
 
 一份面向中文用户的 **VPS 实时补货监控导航、搬瓦工 / DMIT / 绿云 / CN2 GIA / 9929 / CMIN2 线路库存查询、官方优惠码汇总与免费 32 源 IP 纯净度检测手册**，持续维护。
 
