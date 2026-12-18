@@ -32,8 +32,8 @@
 
 | 监控渠道 / 工具 | 覆盖商家与核心能力 | 更新频率 / 推送方式 | 直达入口 |
 |---|---|---|---|
-| **VPS叮 实时库存看板** | 覆盖 **24 家主流商家 1,000+ 套餐**（搬瓦工 / DMIT / 丽萨 / 绿云 / Vmiss / V.PS / HostDare / 野草云 / RackNerd / CloudCone 等），实时查有货、官方循环优惠码与历史售罄耗时 | 每分钟自动抓取 · 网页免费直查 + Web Push | **[vpsding.com](https://vpsding.com/)** |
-| **VPS补货通知 \| vpsding.com** | 搬瓦工(Bandwagon)、DMIT、V.PS、绿云、Vmiss、ZGO、丽萨双 ISP、六六云、云悠等 24 家热门款秒级播报（近 3,000 人订阅） | Telegram 实时推送（无刷屏硬冷却） | **[@vpsding](https://t.me/vpsding)** · [网页实时预览](https://t.me/s/vpsding) |
+| **VPS叮 实时库存看板** | 覆盖 **24 家主流商家 1,000+ 套餐**（搬瓦工 / DMIT / 丽萨 / 绿云 / Vmiss / V.PS / HostDare / 野草云 / RackNerd / CloudCone 等），实时查有货、官方循环优惠码与历史售罄耗时 | 按商家 30 秒–15 分钟定时抓取（检测到补货秒级推送） · 网页免费直查 + Web Push | **[vpsding.com](https://vpsding.com/)** |
+| **VPS补货通知 \| vpsding.com** | 搬瓦工(Bandwagon)、DMIT、V.PS、绿云、Vmiss、ZGO、丽萨双 ISP、六六云、云悠等 24 家热门款检测到补货后秒级播报（近 3,000 人订阅） | Telegram 实时推送（无刷屏硬冷却） | **[@vpsding](https://t.me/vpsding)** · [网页实时预览](https://t.me/s/vpsding) |
 | **VPS叮 精准订阅机器人** | 按单款套餐 / 商家 / 线路（CN2 GIA / 9929 / CMIN2 / 双 ISP）自选订阅，只在有货时私信提醒 | Telegram Bot 定向提醒 | **[@vpsding_bot](https://t.me/vpsding_bot)** |
 | **全网近 7 天补货热度榜** | 汇总最近 7 天哪些热门机型刚补过货、平均多久售罄，帮你判断抢购节奏 | 实时滚动记录 | **[vpsding.com/restock/](https://vpsding.com/restock/)** |
 | **DMIT 官方公告频道** | DMIT 官方线路公告、新品与补货一手消息 | 官方 Telegram | `@dmitnews` |
@@ -108,7 +108,7 @@
 
 - 📊 按地区筛选：[美国 VPS](https://vpsding.com/us/) · [香港 VPS](https://vpsding.com/hk/) · [日本 VPS](https://vpsding.com/jp/) · [新加坡 VPS](https://vpsding.com/sg/)
 - 🏷️ 官方优惠码实时汇总：[VPS 优惠码大全](https://vpsding.com/coupons/)
-- ⚖️ 深度对比决策：[搬瓦工 vs DMIT](https://vpsding.com/vs/bandwagon-vs-dmit/) · [丽萨主机 vs 六六云](https://vpsding.com/vs/lisahost-vs-666clouds/) · [双 ISP VPS vs 静态住宅代理](https://vpsding.com/vs/isp-vps-vs-proxy/) · [CN2 GIA vs CMIN2 vs 9929](https://vpsding.com/vs/cn2-gia-vs-cmin2-vs-9929/)
+- ⚖️ 深度对比决策：[搬瓦工 vs DMIT](https://vpsding.com/vs/bandwagon-vs-dmit/) · [丽萨主机 vs 六六云](https://vpsding.com/vs/lisahost-vs-666clouds/) · [双 ISP VPS vs 静态住宅代理](https://vpsding.com/vs/isp-vps-vs-proxy/) · [CN2 GIA vs CMIN2 vs 9929](https://vpsding.com/vs/cn2-gia-vs-cmin2-vs-9929/) · [VPS 补货监控站对比](https://vpsding.com/vs/vps-monitor-compare/)
 - ⏱️ 补货与大促：[近 7 天全网补货记录](https://vpsding.com/restock/) · [2026 圣诞 VPS 促销汇总](https://vpsding.com/christmas-2026/) · [2026 黑五专题](https://vpsding.com/black-friday-2026/)
 
 ---
@@ -117,10 +117,10 @@
 
 买 VPS 或住宅代理前，强烈建议先测一遍出口 IP 与 `/24` 网段污染度，避免买到表面“原生家宽”、实际已被黑名单举报几十次的肉鸡高危段：
 
-- **网页完整版**：**[https://vpsding.com/ip/](https://vpsding.com/ip/)**（免费在线检测，实时联查 32 项情报源，不保存访客查过的 IP）
-- **终端一行命令**：`curl -sL https://vpsding.com/check`（开源深度体检 CLI：**[0xkaka/claude-ip-check](https://github.com/0xkaka/claude-ip-check)**）
+- **网页完整版**：**[https://vpsding.com/ip/](https://vpsding.com/ip/)**（免费在线检测，实时联查 32 项情报源，全部免费免登录，不建个人查询历史档案，隐私边界见 [隐私政策](https://vpsding.com/privacy/)）
+- **终端一行命令**：`curl -sL https://vpsding.com/check`（开源深度体检 CLI：**[0xkaka/claude-ip-check](https://github.com/0xkaka/claude-ip-check)**（仅客户端脚本以 MIT 开源，实际调用官网 `/api/ip` 聚合接口））
 - 核心能力：
-  - **多源融合纯净度 0–100 综合评分**：融合 **AbuseIPDB 100% 高危库** + **9 大权威实时 DNSBL**（Barracuda / DroneBL / SpamCop / S5H / JustSpam / PSBL / SEM / UCEPROTECT）+ **Scamalytics / ProxyCheck.io / IP-API / IPQuery.io / StopForumSpam / Shodan InternetDB** 实时交叉验证；
+  - **多源融合纯净度 0–100 综合评分**：融合 **16 项本地开源离线威胁库**（含 AbuseIPDB 100% 高危库、Spamhaus DROP、FireHOL L1–L3、IPsum 等）+ **9 家实时 UDP DNSBL**（Barracuda / DroneBL / SpamCop / S5H / JustSpam / PSBL / SEM / UCEPROTECT）+ **Scamalytics / ProxyCheck.io / IP-API / IPQuery.io / StopForumSpam / Shodan InternetDB** 实时交叉验证；
   - **同 `/24` 网段邻居污染度扫描**：秒算同段 256 个 IP 的涉黑比例，识破高污住宅代理池；
   - **Claude 三路出口 + 20 域名分流一致性检测**：一键查出 `claude.ai`、`api.anthropic.com`、`hcaptcha.com`、`challenges.cloudflare.com` 等有无漏分流，并生成 Clash / Mihomo / Shadowrocket / Surge / Loon / Sing-box 规则；
   - **原生/广播 IP、家宽/机房、BGP Tier 1 拓扑、RDAP、时区与 WebRTC 泄露探测**。
@@ -148,4 +148,5 @@
 ## 免责与说明
 
 - 本仓库整理的所有库存与价格数据均来自各商家公开页面，实际价格、库存与线路以商家官网结算页为准。
+- 本仓库数据快照与同步脚本采用 [MIT License](LICENSE) 开源；在线监控与后端聚合评分服务运行于 vpsding.com（全部核心功能免费、免登录），隐私与数据边界见 [隐私政策](https://vpsding.com/privacy/)。
 - 如果这份指南对你有帮助，欢迎点一个 **Star ⭐** 收藏备用！
