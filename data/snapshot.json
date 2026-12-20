@@ -1,10 +1,10 @@
 {
   "source": "VPS叮 (https://vpsding.com/)",
-  "updated_date": "2026-12-19",
+  "updated_date": "2026-12-20",
   "summary": {
     "merchants": 24,
-    "total_plans": 1007,
-    "in_stock_plans": 468,
+    "total_plans": 1008,
+    "in_stock_plans": 466,
     "active_coupons": 16
   },
   "routes": {
@@ -16,20 +16,20 @@
     },
     "9929": {
       "title": "联通 9929 精品线路（三网均衡）",
-      "in_stock": 59,
+      "in_stock": 56,
       "min_usd_month": "$3.71/月",
       "url": "https://vpsding.com/9929/"
     },
     "CMIN2": {
       "title": "移动 CMIN2 高端直连",
       "in_stock": 36,
-      "min_usd_month": "$5.19/月",
+      "min_usd_month": "$4.00/月",
       "url": "https://vpsding.com/cmin2/"
     },
     "ISP": {
       "title": "双 ISP 原生住宅家宽 VPS",
       "in_stock": 91,
-      "min_usd_month": "$4.44/月",
+      "min_usd_month": "$3.72/月",
       "url": "https://vpsding.com/isp/"
     },
     "Under5": {
