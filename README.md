@@ -24,6 +24,10 @@
 | **🆓 2026 免费服务器 / 免费 VPS 大全与避坑榜** | 核验 Oracle 2C12G / AWS $200 / GCP / 免卡容器 / 学生券 + 曝光 ClawCloud Run 停服与 DO 学生包下线 | [reports/2026-free-vps-guide.md](reports/2026-free-vps-guide.md) | [交互教程大全](https://vpsding.com/free-vps/) |
 <!-- AUTO:LIVE_SNAPSHOT:END -->
 
+> 📘 **2026 重磅原创专题（持续更新）**：
+> - **[2026 年 VPS 选购与线路分类完全指南](reports/2026-vps-buying-guide-cn-routes.md)**（CN2 GIA / 9929 / CMIN2 / 双 ISP · 避坑字典 · 26 家实时选型 · 55,884 次 IP 实测）
+> - **[2026 免费免登录 IP 纯净度与黑名单检测工具横评](reports/2026-ip-purity-check-tools-benchmark.md)**（9 款工具客观对比 · 12 个热门 ASN 实测榜 · [vpsding.com/ip/stats/](https://vpsding.com/ip/stats/)）
+
 ---
 
 ## 一、2026 实时 VPS 补货监控网站 & Telegram 推送频道汇总
@@ -32,8 +36,8 @@
 
 | 监控渠道 / 工具 | 覆盖商家与核心能力 | 更新频率 / 推送方式 | 直达入口 |
 |---|---|---|---|
-| **VPS叮 实时库存看板** | 覆盖 **24 家主流商家 1,000+ 套餐**（搬瓦工 / DMIT / 丽萨 / 绿云 / Vmiss / V.PS / HostDare / 野草云 / RackNerd / CloudCone 等），实时查有货、官方循环优惠码与历史售罄耗时 | 按商家 30 秒–15 分钟定时抓取（检测到补货秒级推送） · 网页免费直查 + Web Push | **[vpsding.com](https://vpsding.com/)** |
-| **VPS补货通知 \| vpsding.com** | 搬瓦工(Bandwagon)、DMIT、V.PS、绿云、Vmiss、ZGO、丽萨双 ISP、六六云、云悠等 24 家热门款检测到补货后秒级播报（近 3,000 人订阅） | Telegram 实时推送（无刷屏硬冷却） | **[@vpsding](https://t.me/vpsding)** · [网页实时预览](https://t.me/s/vpsding) |
+| **VPS叮 实时库存看板** | 覆盖 **26 家主流商家 1,100+ 套餐**（搬瓦工 / DMIT / 丽萨 / 绿云 / AkileCloud / RFCHOST / Vmiss / V.PS / HostDare / 野草云 / RackNerd / CloudCone 等），实时查有货、官方循环优惠码与历史售罄耗时 | 按商家 30 秒–15 分钟定时抓取（检测到补货秒级推送） · 网页免费直查 + Web Push | **[vpsding.com](https://vpsding.com/)** |
+| **VPS补货通知 \| vpsding.com** | 搬瓦工(Bandwagon)、DMIT、V.PS、绿云、AkileCloud、RFCHOST、Vmiss、ZGO、丽萨双 ISP、六六云、云悠等 26 家热门款检测到补货后秒级播报（近 3,000 人订阅） | Telegram 实时推送（无刷屏硬冷却） | **[@vpsding](https://t.me/vpsding)** · [网页实时预览](https://t.me/s/vpsding) |
 | **VPS叮 精准订阅机器人** | 按单款套餐 / 商家 / 线路（CN2 GIA / 9929 / CMIN2 / 双 ISP）自选订阅，只在有货时私信提醒 | Telegram Bot 定向提醒 | **[@vpsding_bot](https://t.me/vpsding_bot)** |
 | **全网近 7 天补货热度榜** | 汇总最近 7 天哪些热门机型刚补过货、平均多久售罄，帮你判断抢购节奏 | 实时滚动记录 | **[vpsding.com/restock/](https://vpsding.com/restock/)** |
 | **DMIT 官方公告频道** | DMIT 官方线路公告、新品与补货一手消息 | 官方 Telegram | `@dmitnews` |
@@ -70,7 +74,7 @@
 
 ---
 
-## 三、24 家主流 VPS 商家实时库存与官方优惠码
+## 三、26 家主流 VPS 商家实时库存与官方优惠码
 
 热门限量款（如搬瓦工限量版、DMIT Pro/EB/Wee、V.PS 软银/CN2 GIA、绿云周年款、丽萨双 ISP）经常在几分钟内售罄，建议先看实时库存与循环优惠码：
 
@@ -98,13 +102,15 @@
 |---|---|---|
 | **云悠 (YunYoo)** | 香港/日本/美国/德国高性价比优化小鸡 | [云悠实时库存](https://vpsding.com/yunyoo/) |
 | **绿云 (GreenCloud)** | 日本/新加坡/香港/美欧大盘鸡与周年特价款 | [绿云实时库存](https://vpsding.com/greencloud/) |
+| **AkileCloud** | 香港/日本/台湾/美西多线优化与住宅属性热门款 | [AkileCloud 实时库存](https://vpsding.com/akile/) |
+| **RFCHOST** | 香港/日本/新加坡/台湾/越南 Tier 1 与优化线 | [RFCHOST 实时库存](https://vpsding.com/rfchost/) |
 | **HostDare** | 洛杉矶 CN2 GIA (CSSD) / 普通高性价比年付老牌 | [HostDare 实时库存](https://vpsding.com/hostdare/) |
 | **野草云 (YeCaoYun)** | 香港/美国老牌三网优化特惠年付 | [野草云实时库存](https://vpsding.com/yecaoyun/) |
 | **PanStar (派大星)** | 香港/日本/英国/美国多地区优化与入门款 | [PanStar 实时库存](https://vpsding.com/panstar/) |
 | **闪盾 (ShanDun)** | 英国/香港等特色优化线路 | [闪盾实时库存](https://vpsding.com/shandun/) |
 | **RackNerd** | 年付十几美元起、续费同价经典入门款 | [RackNerd 实时库存](https://vpsding.com/racknerd/) |
 | **CloudCone** | 洛杉矶 MC 机房、高频闪购特价机 | [CloudCone 实时库存](https://vpsding.com/cloudcone/) |
-| **HHost / DediRock / VMRack / AndNode / ColoCrossing** | 美西/亚太特惠与优化线路补充 | [全网 25 家实时筛选](https://vpsding.com/) |
+| **HHost / DediRock / VMRack / AndNode / ColoCrossing** | 美西/亚太特惠与优化线路补充 | [全网 26 家实时筛选](https://vpsding.com/) |
 
 - 📊 按地区筛选：[美国 VPS](https://vpsding.com/us/) · [香港 VPS](https://vpsding.com/hk/) · [日本 VPS](https://vpsding.com/jp/) · [新加坡 VPS](https://vpsding.com/sg/)
 - 🏷️ 官方优惠码实时汇总：[VPS 优惠码大全](https://vpsding.com/coupons/)
@@ -129,6 +135,8 @@
 
 ## 五、精选实操教程（持续更新）
 
+- **[2026 年 VPS 选购与线路分类完全指南（CN2 GIA / 9929 / CMIN2 / 双 ISP 与 55,884 次 IP 实测避坑）](reports/2026-vps-buying-guide-cn-routes.md)** · [VPS叮博客版](https://vpsding.com/blog/articles/2026-vps-buying-guide-cn-routes-and-ip-purity)
+- **[2026 免费免登录 IP 纯净度与多源黑名单检测工具横评（55,884 次实测 · 707 个 ASN）](reports/2026-ip-purity-check-tools-benchmark.md)** · [ASN 实时实测榜](https://vpsding.com/ip/stats/)
 - [2026 免费服务器 / 免费 VPS 大全与 12 篇保姆级申请教程（19 家永久免费云服务器实测 + 避坑榜）](https://vpsding.com/free-vps/)
 - [2026 年 12 月海外优化线路 VPS 行情、补货与 IP 纯净度实测月报（1,008 款套餐数据）](https://vpsding.com/blog/articles/2026-12-overseas-vps-market-restock-data-report)
 - [2026 CFPilot + Cloudflare Pages 免费节点零基础搭建攻略（含优选 IP、DNSHE 免费域名与 VPS 落地解锁）](https://github.com/0xkaka/Cfpilot-guide)
