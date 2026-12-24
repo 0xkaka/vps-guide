@@ -1,8 +1,8 @@
 {
   "source": "VPS叮 (https://vpsding.com/coupons/)",
   "mcp_endpoint": "https://vpsding.com/mcp",
-  "updated_date": "2026-12-23",
-  "active_code_count": 16,
+  "updated_date": "2026-12-24",
+  "active_code_count": 17,
   "expired_warnings": [
     {
       "merchant": "搬瓦工 BandwagonHost",
@@ -108,6 +108,12 @@
       "code": "26VPSFIRSTYEAR20",
       "note": "香港/美国常规 VPS 新购首年 8 折（每账号限 1 次）（长期/循环）",
       "url": "https://vpsding.com/yecaoyun/"
+    },
+    {
+      "merchant": "RFCHOST",
+      "code": "RFC_HAPPY_80",
+      "note": "2026 双旦特惠：全场月付循环 8 折 + 开机送圣诞盲盒（含 1TB 国际流量/$10 余额等）（截止 2027-01-03）",
+      "url": "https://vpsding.com/rfchost/"
     }
   ]
 }
