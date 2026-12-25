@@ -1,40 +1,40 @@
 {
   "source": "VPS叮 (https://vpsding.com/)",
-  "updated_date": "2026-12-24",
+  "updated_date": "2026-12-25",
   "summary": {
     "merchants": 26,
-    "total_plans": 1141,
-    "in_stock_plans": 547,
+    "total_plans": 1143,
+    "in_stock_plans": 446,
     "active_coupons": 17
   },
   "routes": {
     "CN2 GIA": {
       "title": "CN2 GIA 精品线路（电信优选）",
-      "in_stock": 67,
-      "min_usd_month": "$4.47/月",
+      "in_stock": 14,
+      "min_usd_month": "$4.49/月",
       "url": "https://vpsding.com/cn2-gia/"
     },
     "9929": {
       "title": "联通 9929 精品线路（三网均衡）",
-      "in_stock": 66,
-      "min_usd_month": "$2.68/月",
+      "in_stock": 36,
+      "min_usd_month": "$3.73/月",
       "url": "https://vpsding.com/9929/"
     },
     "CMIN2": {
       "title": "移动 CMIN2 高端直连",
-      "in_stock": 40,
-      "min_usd_month": "$3.72/月",
+      "in_stock": 15,
+      "min_usd_month": "$3.74/月",
       "url": "https://vpsding.com/cmin2/"
     },
     "ISP": {
       "title": "双 ISP 原生住宅家宽 VPS",
-      "in_stock": 98,
-      "min_usd_month": "$3.72/月",
+      "in_stock": 97,
+      "min_usd_month": "$3.74/月",
       "url": "https://vpsding.com/isp/"
     },
     "Under5": {
       "title": "月付 $5 以内高性价比低价 VPS",
-      "in_stock": 99,
+      "in_stock": 94,
       "min_usd_month": "$0.91/月",
       "url": "https://vpsding.com/cheap/"
     }
