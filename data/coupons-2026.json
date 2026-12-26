@@ -1,8 +1,8 @@
 {
   "source": "VPS叮 (https://vpsding.com/coupons/)",
   "mcp_endpoint": "https://vpsding.com/mcp",
-  "updated_date": "2026-12-25",
-  "active_code_count": 17,
+  "updated_date": "2026-12-26",
+  "active_code_count": 16,
   "expired_warnings": [
     {
       "merchant": "搬瓦工 BandwagonHost",
@@ -33,14 +33,8 @@
     },
     {
       "merchant": "PanStar",
-      "code": "USPre75DC2",
-      "note": "LAX Premium DC2 7.5 折循环，不限周期；限量，需先领取，领取后 3 天内有效（长期/循环）",
-      "url": "https://vpsding.com/panstar/"
-    },
-    {
-      "merchant": "PanStar",
-      "code": "USPre80DC2",
-      "note": "LAX Premium DC2 8 折循环，不限周期；限量，需先领取，领取后 3 天内有效（长期/循环）",
+      "code": "uspdc21215",
+      "note": "LAX Premium 9 折循环，不限周期（年付叠加 10 个月计价折后约 $62.91/年）；需先到官网活动页领取，领取后 3 天内有效（长期/循环）",
       "url": "https://vpsding.com/panstar/"
     },
     {
