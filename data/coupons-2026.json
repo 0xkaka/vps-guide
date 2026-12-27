@@ -1,8 +1,8 @@
 {
   "source": "VPS叮 (https://vpsding.com/coupons/)",
   "mcp_endpoint": "https://vpsding.com/mcp",
-  "updated_date": "2026-12-26",
-  "active_code_count": 16,
+  "updated_date": "2026-12-27",
+  "active_code_count": 15,
   "expired_warnings": [
     {
       "merchant": "搬瓦工 BandwagonHost",
@@ -17,12 +17,6 @@
       "merchant": "Vmiss",
       "code": "INTL20%OFF",
       "note": "CN.HK.INTL 系列专享 8 折（长期/循环）",
-      "url": "https://vpsding.com/vmiss/"
-    },
-    {
-      "merchant": "Vmiss",
-      "code": "DS20%OFF",
-      "note": "独立服务器专享 8 折（长期/循环）",
       "url": "https://vpsding.com/vmiss/"
     },
     {
