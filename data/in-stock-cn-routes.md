@@ -1,71 +1,71 @@
-# 2026 海外优化线路 VPS 每日实时有货快照（2026-12-28）
+# 2026 海外优化线路 VPS 每日实时有货快照（2026-12-29）
 
-> **数据源**：[VPS叮 实时库存监控](https://vpsding.com/)（覆盖 **26** 家主流商家、**1150** 款套餐、当前有货 **511** 款）
+> **数据源**：[VPS叮 实时库存监控](https://vpsding.com/)（覆盖 **28** 家主流商家、**1193** 款套餐、当前有货 **498** 款）
 > **同步方式**：由 GitHub Actions 每日调用只读 MCP Server (`https://vpsding.com/mcp`) 自动更新；分钟级实时库存与补货秒推见 [vpsding.com](https://vpsding.com/) 与 [@vpsding](https://t.me/vpsding)。
 
 ## 今日各线路在售概览
 
 | 线路 / 场景 | 今日在售数量 | 在售最低价 | 实时筛选入口 |
 |---|---:|---:|---|
-| **CN2 GIA 精品线路（电信优选）** | 65 款 | $4.48/月 | [查看全部实时库存 →](https://vpsding.com/cn2-gia/) |
-| **联通 9929 精品线路（三网均衡）** | 56 款 | $3.72/月 | [查看全部实时库存 →](https://vpsding.com/9929/) |
-| **移动 CMIN2 高端直连** | 35 款 | $5.18/月 | [查看全部实时库存 →](https://vpsding.com/cmin2/) |
-| **双 ISP 原生住宅家宽 VPS** | 99 款 | $3.74/月 | [查看全部实时库存 →](https://vpsding.com/isp/) |
-| **月付 $5 以内高性价比低价 VPS** | 89 款 | $0.91/月 | [查看全部实时库存 →](https://vpsding.com/cheap/) |
+| **CN2 GIA 精品线路（电信优选）** | 63 款 | $4.48/月 | [查看全部实时库存 →](https://vpsding.com/cn2-gia/) |
+| **联通 9929 精品线路（三网均衡）** | 58 款 | $3.72/月 | [查看全部实时库存 →](https://vpsding.com/9929/) |
+| **移动 CMIN2 高端直连** | 36 款 | $5.18/月 | [查看全部实时库存 →](https://vpsding.com/cmin2/) |
+| **双 ISP 原生住宅家宽 VPS** | 99 款 | $4.44/月 | [查看全部实时库存 →](https://vpsding.com/isp/) |
+| **月付 $5 以内高性价比低价 VPS** | 84 款 | $0.91/月 | [查看全部实时库存 →](https://vpsding.com/cheap/) |
 
 ---
 
-## CN2 GIA 精品线路（电信优选）（当前有货 65 款 · 最低 $4.48/月）
+## CN2 GIA 精品线路（电信优选）（当前有货 63 款 · 最低 $4.48/月）
 
 > 完整实时列表：[点击直达 VPS叮 专题页](https://vpsding.com/cn2-gia/)
 
-VPS叮 实时库存查询结果（共匹配 65 款，展示前 15 款 · 数据源：https://vpsding.com/）：
+VPS叮 实时库存查询结果（共匹配 63 款，展示前 15 款 · 数据源：https://vpsding.com/）：
 - [有货] **丽萨主机双ISP 美国CN2 GIA不限流量 - 1Mbps无限流量**（洛杉矶 · 美国洛杉矶机房）｜1 核 / 1 GB / 10 GB / 不限｜月付 ¥30（约 $4.48/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=20｜详情：https://vpsding.com/lisahost/
 - [有货] **丽萨主机双ISP 美国CERA CN2高防 - 精简版**（洛杉矶 · 美国CERA洛杉矶机房）｜1 核 / 512 MB / 10 GB / 100 GB｜月付 ¥40（约 $5.98/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=36｜详情：https://vpsding.com/lisahost/
 - [有货] **丽萨主机双ISP 美国CN2 GIA - 基础版**（洛杉矶 · 美国洛杉矶机房）｜1 核 / 1 GB / 20 GB / 500 GB｜季付 ¥122（约 $6.08/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=7｜详情：https://vpsding.com/lisahost/
 - [有货] **ZoroCloud HK-CN2GIA-Plus**（香港 · CN2 GIA 双程优化）｜1 核 / 1 GB / 20 GB / 200 GB｜月付 ¥49（约 $7.3/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=42｜详情：https://vpsding.com/zorocloud/
 - [有货] **丽萨主机双ISP 美国CERA CN2高防 - 基础版**（洛杉矶 · 美国CERA洛杉矶机房）｜1 核 / 1 GB / 20 GB / 500 GB｜月付 ¥50（约 $7.47/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=32｜详情：https://vpsding.com/lisahost/
-- [有货] **ZoroCloud JP-CN2-Plus**（日本 · CN2 GIA 三网优化）｜1 核 / 1 GB / 20 GB / 300 GB｜月付 ¥59（约 $8.79/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=343｜详情：https://vpsding.com/zorocloud/
 - [有货] **HostDare CSSD2**（洛杉矶 · 洛杉矶 · CN2 GIA / 9929 / CMIN2 NVMe · 2026-12-13 官网核对）｜2 核 / 2 GB / 50 GB / 1 TB｜年付 $115.99（约 $9.67/月）｜购买：https://bill.hostdare.com/aff.php?aff=4898&pid=107｜详情：https://vpsding.com/hostdare/
-- [有货] **丽萨主机双ISP 美国CN2 GIA不限流量 - 2Mbps无限流量**（洛杉矶 · 美国洛杉矶机房）｜1 核 / 1 GB / 20 GB / 不限｜月付 ¥65（约 $9.72/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=21｜详情：https://vpsding.com/lisahost/
+- [有货] **丽萨主机双ISP 美国CN2 GIA不限流量 - 2Mbps无限流量**（洛杉矶 · 美国洛杉矶机房）｜1 核 / 1 GB / 20 GB / 不限｜月付 ¥65（约 $9.71/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=21｜详情：https://vpsding.com/lisahost/
 - [有货] **ZoroCloud US-CNC-Plus**（洛杉矶 · 三网优化 CN2 GIA / 9929 / CMIN2）｜1 核 / 1 GB / 20 GB / 1 TB｜月付 ¥69（约 $10.28/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=306｜详情：https://vpsding.com/zorocloud/
 - [有货] **丽萨主机双ISP 美国CERA CN2高防 - 进阶版**（美国 · 美国CERA机房）｜2 核 / 2 GB / 20 GB / 1.2 TB｜季付 ¥256（约 $12.75/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=34｜详情：https://vpsding.com/lisahost/
 - [有货] **ZoroCloud HK-CN2GIA-Pro**（香港 · CN2 GIA 双程优化）｜2 核 / 2 GB / 40 GB / 500 GB｜月付 ¥89（约 $13.26/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=43｜详情：https://vpsding.com/zorocloud/
-- [有货] **ZoroCloud JP-CN2-Pro**（日本 · CN2 GIA 三网优化）｜2 核 / 2 GB / 40 GB / 500 GB｜月付 ¥99（约 $14.75/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=344｜详情：https://vpsding.com/zorocloud/
 - [有货] **六六云 666Clouds 美国原生IP三网CN2 GIA大带宽 - 2核2G**（美国 · 美国原生IP三网CN2 GIA大带宽）｜2 核 / 2 GB / 30 GB / 1240 GB｜月付 ¥110（约 $16.44/月）｜购买：https://666clouds.com/aff.php?aff=5501&pid=193｜详情：https://vpsding.com/666clouds/
 - [有货] **搬瓦工 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE**（洛杉矶 · USCA_6 · Digital Realty LAX10）｜3 核 / 2 GB / 40 GB / 2 TB｜年付 $299.99（约 $25.0/月）｜购买：https://bandwagonhost.com/aff.php?aff=85031&pid=88｜详情：https://vpsding.com/bandwagon/
 - [有货] **搬瓦工 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE**（大阪 · JPOS_1 · Equinix OS1）｜3 核 / 2 GB / 40 GB / 2 TB｜年付 $299.99（约 $25.0/月）｜购买：https://bandwagonhost.com/aff.php?aff=85031&pid=88｜详情：https://vpsding.com/bandwagon/
+- [有货] **搬瓦工 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE**（洛杉矶 · USCA_9 · Coresite LA2）｜3 核 / 2 GB / 40 GB / 2 TB｜年付 $299.99（约 $25.0/月）｜购买：https://bandwagonhost.com/aff.php?aff=85031&pid=88｜详情：https://vpsding.com/bandwagon/
+- [有货] **搬瓦工 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE**（圣何塞 · USCA_SJC5 · Equinix SV10）｜3 核 / 2 GB / 40 GB / 2 TB｜年付 $299.99（约 $25.0/月）｜购买：https://bandwagonhost.com/aff.php?aff=85031&pid=88｜详情：https://vpsding.com/bandwagon/
 
 ---
 
-## 联通 9929 精品线路（三网均衡）（当前有货 56 款 · 最低 $3.72/月）
+## 联通 9929 精品线路（三网均衡）（当前有货 58 款 · 最低 $3.72/月）
 
 > 完整实时列表：[点击直达 VPS叮 专题页](https://vpsding.com/9929/)
 
-VPS叮 实时库存查询结果（共匹配 56 款，展示前 15 款 · 数据源：https://vpsding.com/）：
+VPS叮 实时库存查询结果（共匹配 58 款，展示前 15 款 · 数据源：https://vpsding.com/）：
 - [有货] **丽萨主机双ISP 美国9929精品网 - 美国原生ip**（洛杉矶 · 美国洛杉矶机房）｜1 核 / 1 GB / 10 GB / 400 GB｜年付 ¥299（约 $3.72/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=66｜详情：https://vpsding.com/lisahost/
 - [有货] **ZGO DE Frankfurt AMD VPS 特价 Starter**（法兰克福 · 9929 Advanced Network Routing · 回国优化）｜1 核 / 1 GB / 10 GB / 1 TB｜年付 $45（约 $3.75/月）｜购买：https://clients.zgovps.com/?cmd=cart&action=add&affid=933&id=160｜详情：https://vpsding.com/zgo/
 - [有货] **AkileCloud DE9929-Starter**（法兰克福 · DE 9929 · 三网优化，9929回程，速度优秀，支持AKDNS解锁流媒体）｜1 核 / 1 GB / 10 GB / 1 TB｜年付 ¥399（约 $4.97/月）｜购买：https://akile.ai/shop/server?type=traffic&areaId=1&nodeId=46&planId=1106&aff_code=0c11ee7f-4dda-4a41-af51-af9155997db6｜详情：https://vpsding.com/akile/
 - [有货] **ZoroCloud US-Titan-Mini**（美国 · 9929 & CMIN2 原生双ISP）｜1 核 / 1 GB / 10 GB / 400 GB｜月付 ¥34.8（约 $5.18/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=354｜详情：https://vpsding.com/zorocloud/
 - [有货] **ZoroCloud DE-9929-Mini**（法兰克福 · 双程 9929 优化）｜1 核 / 1 GB / 20 GB / 500 GB｜月付 ¥35.8（约 $5.33/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=360｜详情：https://vpsding.com/zorocloud/
 - [有货] **ZGO DE Frankfurt AMD VPS Starter**（法兰克福 · 9929 Advanced Network Routing · 回国优化）｜1 核 / 1 GB / 10 GB / 1 TB｜年付 $66（约 $5.5/月）｜购买：https://clients.zgovps.com/?cmd=cart&action=add&affid=933&id=156｜详情：https://vpsding.com/zgo/
+- [有货] **ZoroCloud US-9929-Mini**（洛杉矶 · 双程 9929 优化）｜1 核 / 1 GB / 20 GB / 500 GB｜月付 ¥39（约 $5.81/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=304｜详情：https://vpsding.com/zorocloud/
 - [有货] **PanStar DEPro Mini**（法兰克福 · DE Pro · CN2 9929 CMI2 三网优化 精品线路）｜1 核 / 1 GB / 10 GB / 1024 GB｜年付 $69.9（约 $5.83/月）｜购买：https://panstar.ai/servers?regionId=7&nodeId=16&productId=21&planId=236&cycle=12&aff=YYPHCCPO｜详情：https://vpsding.com/panstar/
-- [有货] **丽萨主机双ISP 【特价年付】美国9929精品网络双ISP住宅IP VPS - 特价年付版**（洛杉矶 · 美国洛杉矶机房）｜1 核 / 1 GB / 10 GB / 600 GB｜年付 ¥499（约 $6.22/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=168｜详情：https://vpsding.com/lisahost/
-- [有货] **丽萨主机双ISP 德国9929精品网络双栈双原生IP VPS - 特价年付版**（德国 · 德国法兰克福机房）｜1 核 / 1 GB / 10 GB / 600 GB｜年付 ¥499（约 $6.22/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=221｜详情：https://vpsding.com/lisahost/
-- [有货] **丽萨主机双ISP 美国9929精品网络 - 双ISP家宽住宅美国原生IP**（洛杉矶 · 美国洛杉矶机房）｜1 核 / 1 GB / 10 GB / 600 GB｜年付 ¥499（约 $6.22/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=61｜详情：https://vpsding.com/lisahost/
-- [有货] **丽萨主机双ISP 德国9929精品网络双栈双原生IP VPS - 特价年付版**（德国 · 德国法兰克福机房）｜1 核 / 1 GB / 10 GB / 600 GB｜年付 ¥499（约 $6.22/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=223｜详情：https://vpsding.com/lisahost/
+- [有货] **丽萨主机双ISP 【特价年付】美国9929精品网络双ISP住宅IP VPS - 特价年付版**（洛杉矶 · 美国洛杉矶机房）｜1 核 / 1 GB / 10 GB / 600 GB｜年付 ¥499（约 $6.21/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=168｜详情：https://vpsding.com/lisahost/
+- [有货] **丽萨主机双ISP 德国9929精品网络双栈双原生IP VPS - 特价年付版**（德国 · 德国法兰克福机房）｜1 核 / 1 GB / 10 GB / 600 GB｜年付 ¥499（约 $6.21/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=221｜详情：https://vpsding.com/lisahost/
+- [有货] **丽萨主机双ISP 美国9929精品网络 - 双ISP家宽住宅美国原生IP**（洛杉矶 · 美国洛杉矶机房）｜1 核 / 1 GB / 10 GB / 600 GB｜年付 ¥499（约 $6.21/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=61｜详情：https://vpsding.com/lisahost/
+- [有货] **丽萨主机双ISP 德国9929精品网络双栈双原生IP VPS - 特价年付版**（德国 · 德国法兰克福机房）｜1 核 / 1 GB / 10 GB / 600 GB｜年付 ¥499（约 $6.21/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=223｜详情：https://vpsding.com/lisahost/
+- [有货] **ZoroCloud US-9929-Plus**（洛杉矶 · 双程 9929 优化）｜1 核 / 1 GB / 20 GB / 1 TB｜月付 ¥49（约 $7.3/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=59｜详情：https://vpsding.com/zorocloud/
 - [有货] **ZoroCloud DE-9929-Plus**（法兰克福 · 双程 9929 优化）｜1 核 / 1 GB / 20 GB / 1 TB｜月付 ¥49（约 $7.3/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=361｜详情：https://vpsding.com/zorocloud/
 - [有货] **ZGO DE Frankfurt AMD VPS 特价 Standard**（法兰克福 · 9929 Advanced Network Routing · 回国优化）｜2 核 / 2 GB / 20 GB / 2 TB｜年付 $88（约 $7.33/月）｜购买：https://clients.zgovps.com/?cmd=cart&action=add&affid=933&id=161｜详情：https://vpsding.com/zgo/
-- [有货] **ZoroCloud US-TItan-Plus**（美国 · 9929 & CMIN2 原生双ISP）｜1 核 / 1 GB / 20 GB / 1 TB｜月付 ¥50（约 $7.45/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=335｜详情：https://vpsding.com/zorocloud/
-- [有货] **六六云 666Clouds 美西原生IP双ISP - 9929优化线路 - 1核1G**（美西 · 美西原生IP双ISP - 9929优化线路）｜1 核 / 1 GB / 15 GB / 1024 GB｜月付 ¥55（约 $8.22/月）｜购买：https://666clouds.com/aff.php?aff=5501&pid=187｜详情：https://vpsding.com/666clouds/
 
 ---
 
-## 移动 CMIN2 高端直连（当前有货 35 款 · 最低 $5.18/月）
+## 移动 CMIN2 高端直连（当前有货 36 款 · 最低 $5.18/月）
 
 > 完整实时列表：[点击直达 VPS叮 专题页](https://vpsding.com/cmin2/)
 
-VPS叮 实时库存查询结果（共匹配 35 款，展示前 15 款 · 数据源：https://vpsding.com/）：
+VPS叮 实时库存查询结果（共匹配 36 款，展示前 15 款 · 数据源：https://vpsding.com/）：
 - [有货] **ZoroCloud US-Titan-Mini**（美国 · 9929 & CMIN2 原生双ISP）｜1 核 / 1 GB / 10 GB / 400 GB｜月付 ¥34.8（约 $5.18/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=354｜详情：https://vpsding.com/zorocloud/
 - [有货] **HHOST LA China Optimized 1C2G 10G**（洛杉矶 · Los Angeles · LA China Optimized）｜1 核 / 2 GB / 10 GB / 400 GB｜年付 $80（约 $6.67/月）｜购买：https://members.hhost.com/Console/Aff/click?flag=rHtyj5&pid=44&cycle=1｜详情：https://vpsding.com/hhost/
 - [有货] **ZoroCloud US-TItan-Plus**（美国 · 9929 & CMIN2 原生双ISP）｜1 核 / 1 GB / 20 GB / 1 TB｜月付 ¥50（约 $7.45/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=335｜详情：https://vpsding.com/zorocloud/
@@ -77,19 +77,18 @@ VPS叮 实时库存查询结果（共匹配 35 款，展示前 15 款 · 数据�
 - [有货] **六六云 666Clouds 英国-三网双向优化 - 2核2G**（英国 · 英国-三网双向优化）｜2 核 / 2 GB / 30 GB / 2048 GB｜月付 ¥110（约 $16.44/月）｜购买：https://666clouds.com/aff.php?aff=5501&pid=207｜详情：https://vpsding.com/666clouds/
 - [有货] **Vmiss 洛杉矶 CMIN2 Elite**（洛杉矶 · 三网 CMIN2）｜2 核 / 4 GB / 40 GB / 2 TB｜年付 C$300（约 $17.42/月）｜购买：https://app.vmiss.com/aff.php?aff=7151&gid=13｜详情：https://vpsding.com/vmiss/
 - [有货] **RFCHOST HK-CO-Mini**（香港 · HK-CO 香港大陆优化 · 三网直连（CN2 / 优化联通 / CMIN2·CMI））｜1 核 / 1 GB / 15 GB / 1.5 TB｜月付 $24.99（约 $24.99/月）｜购买：https://my.rfchost.com/aff.php?aff=2028&pid=160｜详情：https://vpsding.com/rfchost/
+- [有货] **RFCHOST SG-CO-Max**（香港 · HK-CO 香港大陆优化 · 三网直连（CN2 / 优化联通 / CMIN2·CMI））｜1 核 / – / 1 GB / –｜月付 $24.99（约 $24.99/月）｜购买：https://my.rfchost.com/aff.php?aff=2028&pid=284｜详情：https://vpsding.com/rfchost/
 - [有货] **搬瓦工 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE**（洛杉矶 · USCA_6 · Digital Realty LAX10）｜3 核 / 2 GB / 40 GB / 2 TB｜年付 $299.99（约 $25.0/月）｜购买：https://bandwagonhost.com/aff.php?aff=85031&pid=88｜详情：https://vpsding.com/bandwagon/
 - [有货] **搬瓦工 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE**（洛杉矶 · USCA_9 · Coresite LA2）｜3 核 / 2 GB / 40 GB / 2 TB｜年付 $299.99（约 $25.0/月）｜购买：https://bandwagonhost.com/aff.php?aff=85031&pid=88｜详情：https://vpsding.com/bandwagon/
 - [有货] **搬瓦工 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE**（圣何塞 · USCA_SJC5 · Equinix SV10）｜3 核 / 2 GB / 40 GB / 2 TB｜年付 $299.99（约 $25.0/月）｜购买：https://bandwagonhost.com/aff.php?aff=85031&pid=88｜详情：https://vpsding.com/bandwagon/
-- [有货] **搬瓦工 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE**（温哥华 · CABC_6 · Cologix VAN3）｜3 核 / 2 GB / 40 GB / 2 TB｜年付 $299.99（约 $25.0/月）｜购买：https://bandwagonhost.com/aff.php?aff=85031&pid=88｜详情：https://vpsding.com/bandwagon/
 
 ---
 
-## 双 ISP 原生住宅家宽 VPS（当前有货 99 款 · 最低 $3.74/月）
+## 双 ISP 原生住宅家宽 VPS（当前有货 99 款 · 最低 $4.44/月）
 
 > 完整实时列表：[点击直达 VPS叮 专题页](https://vpsding.com/isp/)
 
 VPS叮 实时库存查询结果（共匹配 99 款，展示前 15 款 · 数据源：https://vpsding.com/）：
-- [有货] **云悠 YUNYOO 洛杉矶4837ISP-TCVM - Mini**（洛杉矶 · 洛杉矶ISP · 美国西部ISP原生IP）｜1 核 / 1 GB / 10 GB / 500 GB｜月付 ¥24.99（约 $3.74/月）｜购买：https://yunyoo.cc/cart?action=configureproduct&pid=137&aff=BOLHJJVJ｜详情：https://vpsding.com/yunyoo/
 - [有货] **ZoroCloud HK-BGP-Mini**（香港 · BGP 原生双ISP）｜1 核 / 1 GB / 20 GB / 1 TB｜月付 ¥29.8（约 $4.44/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=432｜详情：https://vpsding.com/zorocloud/
 - [有货] **丽萨主机双ISP 【特价年付】美国芝加哥双isp家宽住宅原生VPS - 特价年付版**（芝加哥 · 美国芝加哥机房）｜1 核 / 1 GB / 10 GB / 600 GB｜年付 ¥399（约 $4.97/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=176｜详情：https://vpsding.com/lisahost/
 - [有货] **丽萨主机双ISP 美国4837三网大陆回程优化 - 双ISP家宽住宅美国原生IP**（洛杉矶 · 美国洛杉矶机房）｜1 核 / 1 GB / 10 GB / 600 GB｜年付 ¥399（约 $4.97/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=52｜详情：https://vpsding.com/lisahost/
@@ -104,14 +103,15 @@ VPS叮 实时库存查询结果（共匹配 99 款，展示前 15 款 · 数据�
 - [有货] **丽萨主机双ISP 【特价年付】英国双ISP住宅IP VPS - 特价年付版**（英国 · 英国BGP网络）｜1 核 / 1 GB / 10 GB / 2 TB｜年付 ¥466（约 $5.8/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=173｜详情：https://vpsding.com/lisahost/
 - [有货] **丽萨主机双ISP 英国双ISP住宅IP VPS - 特价年付版**（英国 · 英国BGP网络）｜1 核 / 1 GB / 10 GB / 2 TB｜年付 ¥466（约 $5.8/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=103｜详情：https://vpsding.com/lisahost/
 - [有货] **ZoroCloud HK-BGP-Plus**（香港 · BGP 原生双ISP）｜1 核 / 1 GB / 20 GB / 2 TB｜月付 ¥39（约 $5.81/月）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=433｜详情：https://vpsding.com/zorocloud/
+- [有货] **丽萨主机双ISP 【特价年付】美国9929精品网络双ISP住宅IP VPS - 特价年付版**（洛杉矶 · 美国洛杉矶机房）｜1 核 / 1 GB / 10 GB / 600 GB｜年付 ¥499（约 $6.21/月）｜购买：https://lisahost.com/aff.php?aff=15004&pid=168｜详情：https://vpsding.com/lisahost/
 
 ---
 
-## 月付 $5 以内高性价比低价 VPS（当前有货 89 款 · 最低 $0.91/月）
+## 月付 $5 以内高性价比低价 VPS（当前有货 84 款 · 最低 $0.91/月）
 
 > 完整实时列表：[点击直达 VPS叮 专题页](https://vpsding.com/cheap/)
 
-VPS叮 实时库存查询结果（共匹配 89 款，展示前 15 款 · 数据源：https://vpsding.com/）：
+VPS叮 实时库存查询结果（共匹配 84 款，展示前 15 款 · 数据源：https://vpsding.com/）：
 - [有货] **Dedirock Yearly Promo VPS Saver**（纽约 / 洛杉矶（下单时选） · 官网 KVMSuperSale 页）｜1 核 / 1 GB / 10 GB / 1 TB｜年付 $10.88（约 $0.91/月）｜购买：https://billing.dedirock.com/index.php/store/yearly-promo/yearly-promo-saver?aff=999｜详情：https://vpsding.com/dedirock/
 - [有货] **CloudCone XMAS26-STOR-VPS-1**（洛杉矶 · Los Angeles, CA - DC4）｜1 核 / 1 GB / 55 GB / 4 TB｜年付 $14.24（约 $1.19/月）｜购买：https://app.cloudcone.com/vps/562/create?token=xmas26-stor-vps-1&ref=14727｜详情：https://vpsding.com/cloudcone/
 - [有货] **野草云 YeCaoYun HK-P-Intel-2C512M-T10**（香港 · 香港特价轻量 BGP）｜2 核 / 512 MB / 10 GB / 500 GB｜年付 ¥99（约 $1.23/月）｜购买：https://my.yecaoyun.com/aff.php?aff=8789&pid=797｜详情：https://vpsding.com/yecaoyun/
