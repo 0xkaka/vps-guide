@@ -167,7 +167,7 @@ def main() -> int:
 
     # 3. Write data/in-stock-cn-routes.md
     lines = [
-        f"# 2026 海外优化线路 VPS 每日实时有货快照（{date_str}）",
+        f"# {date_str[:4]} 海外优化线路 VPS 每日实时有货快照（{date_str}）",
         "",
         f"> **数据源**：[VPS叮 实时库存监控]({BASE_URL}/)（覆盖 **{summary['merchants']}** 家主流商家、**{summary['total_plans']}** 款套餐、当前有货 **{summary['in_stock_plans']}** 款）",
         f"> **同步方式**：由 GitHub Actions 每日调用只读 MCP Server (`{BASE_URL}/mcp`) 自动更新；分钟级实时库存与补货秒推见 [vpsding.com]({BASE_URL}/) 与 [@vpsding](https://t.me/vpsding)。",
@@ -196,7 +196,7 @@ def main() -> int:
 
     # 4. Write data/recent-restocks.md
     restock_doc = "\n".join([
-        f"# 2026 海外热门 VPS 近 7 天补货记录快照（{date_str}）",
+        f"# {date_str[:4]} 海外热门 VPS 近 7 天补货记录快照（{date_str}）",
         "",
         f"> **数据源**：[VPS叮 全网补货记录]({BASE_URL}/restock/) · 秒级推送频道 [@vpsding](https://t.me/vpsding) · 精准定向订阅 [@vpsding_bot](https://t.me/vpsding_bot)",
         f"> **自动同步日期**：{date_str}",
@@ -219,8 +219,11 @@ def main() -> int:
             "restock": f"{BASE_URL}/restock/",
             "ip_lab": f"{BASE_URL}/ip/",
             "init_prompt": f"{BASE_URL}/init/",
+            "calc": f"{BASE_URL}/calc/",
+            "bench": f"{BASE_URL}/bench/",
             "llms_txt": f"{BASE_URL}/llms.txt",
             "mcp": f"{BASE_URL}/mcp",
+            "wikidata": "https://www.wikidata.org/wiki/Q143304231",
         },
         "latest_monthly_report": {
             "month": "2026-12",
@@ -246,7 +249,7 @@ def main() -> int:
         "| 实时数据资产 / 一手报告 | 今日快照亮点 | GitHub 开源直读 | 官网分钟级实时版 |",
         "|---|---|---|---|",
         f"| **三网优化与低价有货快照** | CN2 GIA {route_stats['CN2 GIA']['in_stock']} 款（{route_stats['CN2 GIA']['min_usd_month']}起）· 9929 {route_stats['9929']['in_stock']} 款（{route_stats['9929']['min_usd_month']}起）· 双 ISP {route_stats['ISP']['in_stock']} 款 | [data/in-stock-cn-routes.md](data/in-stock-cn-routes.md) | [vpsding.com]({BASE_URL}/) |",
-        f"| **25 家官方优惠码清单（含搬瓦工失效核验）** | {len(coupons_list)} 枚实测循环/活动码 + 18 家直降规律（Markdown + JSON） | [data/coupons-2026.md](data/coupons-2026.md) · [JSON](data/coupons-2026.json) | [vpsding.com/coupons/]({BASE_URL}/coupons/) |",
+        f"| **{summary['merchants']} 家官方优惠码清单（含搬瓦工失效核验）** | {len(coupons_list)} 枚实测循环/活动码 + 官方直降规律（Markdown + JSON） | [data/coupons-2026.md](data/coupons-2026.md) · [JSON](data/coupons-2026.json) | [vpsding.com/coupons/]({BASE_URL}/coupons/) |",
         f"| **近 7 天热门补货时间线** | 最新 25 条实测补货记录与当前有货状态 | [data/recent-restocks.md](data/recent-restocks.md) | [vpsding.com/restock/]({BASE_URL}/restock/) |",
         f"| **📈 2026 年 12 月一手行业数据月报** | 基于 1,008 款套餐 · 8,900 条订阅 · 12,823 次 IP 纯净度与 3,518 次 Claude 分流泄漏实测 | [reports/2026-12-vps-market-report.md](reports/2026-12-vps-market-report.md) | [博客原文]({BASE_URL}/blog/articles/2026-12-overseas-vps-market-restock-data-report) |",
         f"| **🆓 2026 免费服务器 / 免费 VPS 大全与避坑榜** | 核验 Oracle 2C12G / AWS $200 / GCP / 免卡容器 / 学生券 + 曝光 ClawCloud Run 停服与 DO 学生包下线 | [reports/2026-free-vps-guide.md](reports/2026-free-vps-guide.md) | [交互教程大全]({BASE_URL}/free-vps/) |",
