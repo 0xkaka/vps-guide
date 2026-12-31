@@ -1,31 +1,31 @@
-# 2026 海外热门 VPS 近 7 天补货记录快照（2026-12-30）
+# 2026 海外热门 VPS 近 7 天补货记录快照（2026-12-31）
 
 > **数据源**：[VPS叮 全网补货记录](https://vpsding.com/restock/) · 秒级推送频道 [@vpsding](https://t.me/vpsding) · 精准定向订阅 [@vpsding_bot](https://t.me/vpsding_bot)
-> **自动同步日期**：2026-12-30
+> **自动同步日期**：2026-12-31
 
 VPS叮 近 7 天最新补货记录（实时榜单：https://vpsding.com/restock/ · 秒推频道 https://t.me/vpsding）：
-- 2026-12-30 09:32 CST｜[已售罄] **绿云 BudgetKVMJPVF-3**（年付 $45）｜购买：https://greencloudvps.com/billing/aff.php?aff=10387&pid=1305｜https://vpsding.com/greencloud/
-- 2026-12-30 09:27 CST｜[当前有货] **干杯云 Ganbei 美国加州 AT&T 商业宽带 PRO**（月付 ¥188）｜购买：https://ganbei.cloud/r/YXFVOOYX｜https://vpsding.com/ganbei/
-- 2026-12-30 09:19 CST｜[当前有货] **PPFlight SCRAP 边角料 S**（月付 $3.68）｜购买：https://www.ppflight.com/?aff=1560&pid=83｜https://vpsding.com/ppflight/
-- 2026-12-30 09:12 CST｜[已售罄] **云悠 YUNYOO 洛杉矶C.Std.T - Plus**（月付 ¥24.99）｜购买：https://yunyoo.cc/cart?fid=1&gid=13&aff=BOLHJJVJ｜https://vpsding.com/yunyoo/
-- 2026-12-30 09:08 CST｜[当前有货] **六六云 666Clouds 美国年付特价 - 美西NTT线路 - 原规格**（年付 ¥199）｜购买：https://666clouds.com/aff.php?aff=5501&pid=225｜https://vpsding.com/666clouds/
-- 2026-12-30 08:57 CST｜[已售罄] **云悠 YUNYOO 洛杉矶C.Std.T - Plus**（月付 ¥24.99）｜购买：https://yunyoo.cc/cart?fid=1&gid=13&aff=BOLHJJVJ｜https://vpsding.com/yunyoo/
-- 2026-12-30 08:50 CST｜[已售罄] **干杯云 Ganbei 美国加州 AT&T 商业宽带 PRO · 网关升级版**（月付 ¥200）｜购买：https://ganbei.cloud/r/YXFVOOYX｜https://vpsding.com/ganbei/
-- 2026-12-30 08:35 CST｜[已售罄] **干杯云 Ganbei 美国加州 AT&T 商业宽带 PRO · 网关升级版**（月付 ¥200）｜购买：https://ganbei.cloud/r/YXFVOOYX｜https://vpsding.com/ganbei/
-- 2026-12-30 08:29 CST｜[当前有货] **云悠 YUNYOO 法兰克福C.Std - Plus**（月付 ¥26.99）｜购买：https://yunyoo.cc/cart?action=configureproduct&pid=188&aff=BOLHJJVJ｜https://vpsding.com/yunyoo/
-- 2026-12-30 08:23 CST｜[当前有货] **PPFlight SCRAP 边角料 S**（月付 $3.68）｜购买：https://www.ppflight.com/?aff=1560&pid=83｜https://vpsding.com/ppflight/
-- 2026-12-30 08:11 CST｜[当前有货] **V.PS HKG Pro**（月付 €9.95）｜购买：https://vps.hosting/?cmd=cart&action=add&affid=2594&id=288｜https://vpsding.com/vps/
-- 2026-12-30 08:10 CST｜[已售罄] **V.PS SYD Essential**（年付 €79.95）｜购买：https://vps.hosting/?cmd=cart&action=add&affid=2594&id=153｜https://vpsding.com/vps/
-- 2026-12-30 08:10 CST｜[已售罄] **V.PS NRT Pro**（年付 €99.95）｜购买：https://vps.hosting/?cmd=cart&action=add&affid=2594&id=150｜https://vpsding.com/vps/
-- 2026-12-30 08:10 CST｜[已售罄] **V.PS NRT Starter**（年付 €69.95）｜购买：https://vps.hosting/?cmd=cart&action=add&affid=2594&id=148｜https://vpsding.com/vps/
-- 2026-12-30 08:00 CST｜[已售罄] **干杯云 Ganbei 美国加州 AT&T 商业宽带 PRO · 网关升级版**（月付 ¥200）｜购买：https://ganbei.cloud/r/YXFVOOYX｜https://vpsding.com/ganbei/
-- 2026-12-30 07:44 CST｜[已售罄] **云悠 YUNYOO 日本东京 TCVM - Basic**（月付 ¥27.99）｜购买：https://yunyoo.cc/cart?fid=5&gid=21&aff=BOLHJJVJ｜https://vpsding.com/yunyoo/
-- 2026-12-30 07:20 CST｜[当前有货] **PPFlight SCRAP 边角料 S**（月付 $3.68）｜购买：https://www.ppflight.com/?aff=1560&pid=83｜https://vpsding.com/ppflight/
-- 2026-12-30 06:03 CST｜[当前有货] **PPFlight SCRAP 边角料 S**（月付 $3.68）｜购买：https://www.ppflight.com/?aff=1560&pid=83｜https://vpsding.com/ppflight/
-- 2026-12-30 04:04 CST｜[当前有货] **PPFlight SCRAP 边角料 S**（月付 $3.68）｜购买：https://www.ppflight.com/?aff=1560&pid=83｜https://vpsding.com/ppflight/
-- 2026-12-30 03:42 CST｜[当前有货] **PPFlight SCRAP 边角料 S**（月付 $3.68）｜购买：https://www.ppflight.com/?aff=1560&pid=83｜https://vpsding.com/ppflight/
-- 2026-12-30 03:36 CST｜[当前有货] **PPFlight SCRAP 边角料 S**（月付 $3.68）｜购买：https://www.ppflight.com/?aff=1560&pid=83｜https://vpsding.com/ppflight/
-- 2026-12-30 03:21 CST｜[当前有货] **PPFlight SCRAP 边角料 S**（月付 $3.68）｜购买：https://www.ppflight.com/?aff=1560&pid=83｜https://vpsding.com/ppflight/
-- 2026-12-30 02:26 CST｜[当前有货] **ZoroCloud UK-9929-Pro**（月付 ¥89）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=89｜https://vpsding.com/zorocloud/
-- 2026-12-30 02:26 CST｜[当前有货] **ZoroCloud UK-9929-Plus**（月付 ¥49）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=88｜https://vpsding.com/zorocloud/
-- 2026-12-30 02:26 CST｜[当前有货] **ZoroCloud JP-TRI-Pro**（月付 ¥79）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=423｜https://vpsding.com/zorocloud/
+- 2026-12-31 09:35 CST｜[当前有货] **干杯云 Ganbei 美国加州 AT&T 商业宽带 PRO · 网关升级版**（月付 ¥200）｜购买：https://ganbei.cloud/r/YXFVOOYX｜https://vpsding.com/ganbei/
+- 2026-12-31 09:35 CST｜[当前有货] **干杯云 Ganbei 美国加州 AT&T 商业宽带 PRO**（月付 ¥188）｜购买：https://ganbei.cloud/r/YXFVOOYX｜https://vpsding.com/ganbei/
+- 2026-12-31 09:35 CST｜[当前有货] **干杯云 Ganbei 美国加州 AT&T 家宽**（月付 ¥138）｜购买：https://ganbei.cloud/r/YXFVOOYX｜https://vpsding.com/ganbei/
+- 2026-12-31 09:12 CST｜[已售罄] **云悠 YUNYOO 洛杉矶4837ISP-TCVM - Mini**（月付 ¥24.99）｜购买：https://yunyoo.cc/cart?fid=5&gid=24&aff=BOLHJJVJ｜https://vpsding.com/yunyoo/
+- 2026-12-31 09:00 CST｜[当前有货] **ZGO DE Frankfurt AMD VPS Starter**（年付 $66）｜购买：https://clients.zgovps.com/?cmd=cart&action=add&affid=933&id=156｜https://vpsding.com/zgo/
+- 2026-12-31 09:00 CST｜[当前有货] **ZGO Osaka AMD Performance VPS Starter**（年付 $52）｜购买：https://clients.zgovps.com/?cmd=cart&action=add&affid=933&id=11｜https://vpsding.com/zgo/
+- 2026-12-31 09:00 CST｜[已售罄] **ZGO Los Angeles Global VPS Standard**（年付 $40）｜购买：https://clients.zgovps.com/?cmd=cart&action=add&affid=933&id=85｜https://vpsding.com/zgo/
+- 2026-12-31 09:00 CST｜[已售罄] **ZGO Los Angeles Global VPS Starter**（年付 $28）｜购买：https://clients.zgovps.com/?cmd=cart&action=add&affid=933&id=84｜https://vpsding.com/zgo/
+- 2026-12-31 09:00 CST｜[已售罄] **ZGO Los Angeles Intel Performance VPS Starter**（年付 $72）｜购买：https://clients.zgovps.com/?cmd=cart&action=add&affid=933&id=26｜https://vpsding.com/zgo/
+- 2026-12-31 08:20 CST｜[当前有货] **干杯云 Ganbei 美国加州 AT&T 家宽**（月付 ¥138）｜购买：https://ganbei.cloud/r/YXFVOOYX｜https://vpsding.com/ganbei/
+- 2026-12-31 08:05 CST｜[已售罄] **V.PS NRT Starter**（年付 €69.95）｜购买：https://vps.hosting/?cmd=cart&action=add&affid=2594&id=148｜https://vpsding.com/vps/
+- 2026-12-31 06:36 CST｜[当前有货] **ZoroCloud JP-TRI-Plus**（月付 ¥39.8）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=422｜https://vpsding.com/zorocloud/
+- 2026-12-31 06:33 CST｜[已售罄] **PanStar JPPlus Growth**（年付 $179.9）｜购买：https://panstar.ai/servers?regionId=9&nodeId=15&productId=20&planId=204&cycle=12&aff=YYPHCCPO｜https://vpsding.com/panstar/
+- 2026-12-31 06:33 CST｜[已售罄] **PanStar JPPlus Starter**（年付 $99.9）｜购买：https://panstar.ai/servers?regionId=9&nodeId=15&productId=20&planId=207&cycle=12&aff=YYPHCCPO｜https://vpsding.com/panstar/
+- 2026-12-31 06:33 CST｜[已售罄] **PanStar JPPlus Mini**（年付 $59.9）｜购买：https://panstar.ai/servers?regionId=9&nodeId=15&productId=20&planId=202&cycle=12&aff=YYPHCCPO｜https://vpsding.com/panstar/
+- 2026-12-31 05:58 CST｜[已售罄] **云悠 YUNYOO 洛杉矶C.Lite - Baisc**（月付 ¥32.99）｜购买：https://yunyoo.cc/cart?fid=1&gid=36&aff=BOLHJJVJ｜https://vpsding.com/yunyoo/
+- 2026-12-31 05:24 CST｜[已售罄] **Vmiss JP.TKY.BGP.Core**（年付 C$100）｜购买：https://app.vmiss.com/aff.php?aff=7151&gid=11｜https://vpsding.com/vmiss/
+- 2026-12-31 04:27 CST｜[已售罄] **云悠 YUNYOO 洛杉矶C.Lite - Mini**（月付 ¥17.99）｜购买：https://yunyoo.cc/cart?fid=1&gid=36&aff=BOLHJJVJ｜https://vpsding.com/yunyoo/
+- 2026-12-31 04:27 CST｜[已售罄] **云悠 YUNYOO 香港四区 TCVM - Mini**（月付 ¥15.99）｜购买：https://yunyoo.cc/cart?fid=5&gid=16&aff=BOLHJJVJ｜https://vpsding.com/yunyoo/
+- 2026-12-31 04:20 CST｜[已售罄] **Vmiss JP.TKY.IIJ.Core**（年付 C$100）｜购买：https://app.vmiss.com/aff.php?aff=7151&gid=10｜https://vpsding.com/vmiss/
+- 2026-12-31 03:42 CST｜[已售罄] **云悠 YUNYOO 日本东京Lite TCVM - Mini**（月付 ¥15.99）｜购买：https://yunyoo.cc/cart?fid=5&gid=23&aff=BOLHJJVJ｜https://vpsding.com/yunyoo/
+- 2026-12-31 02:39 CST｜[已售罄] **Vmiss JP.TKY.IIJ.Core**（年付 C$100）｜购买：https://app.vmiss.com/aff.php?aff=7151&gid=10｜https://vpsding.com/vmiss/
+- 2026-12-31 02:38 CST｜[已售罄] **Vmiss JP.TKY.BGP.Core**（年付 C$100）｜购买：https://app.vmiss.com/aff.php?aff=7151&gid=11｜https://vpsding.com/vmiss/
+- 2026-12-31 02:36 CST｜[当前有货] **ZoroCloud JP-TRI-Plus**（月付 ¥39.8）｜购买：https://my.zorocloud.com/aff.php?aff=3058&pid=422｜https://vpsding.com/zorocloud/
+- 2026-12-31 02:11 CST｜[已售罄] **云悠 YUNYOO 法兰克福C.Std - Mini**（月付 ¥15.99）｜购买：https://yunyoo.cc/cart?fid=1&gid=35&aff=BOLHJJVJ｜https://vpsding.com/yunyoo/
