@@ -1,8 +1,8 @@
 {
   "source": "VPS叮 (https://vpsding.com/coupons/)",
   "mcp_endpoint": "https://vpsding.com/mcp",
-  "updated_date": "2026-12-31",
-  "active_code_count": 16,
+  "updated_date": "2027-01-01",
+  "active_code_count": 19,
   "expired_warnings": [
     {
       "merchant": "搬瓦工 BandwagonHost",
@@ -30,6 +30,12 @@
       "code": "year30off",
       "note": "常规年付循环 7 折（续费同价，特价款除外）（长期/循环）",
       "url": "https://vpsding.com/666clouds/"
+    },
+    {
+      "merchant": "干杯云 Ganbei",
+      "code": "官网领9折专属码",
+      "note": "圣诞 & 2027 新年活动：关注官方 X (@ganbeicloud) 免费领专属 9 折循环码，新购与续费均可使用（特价款除外）（截止 2027-01-04）",
+      "url": "https://vpsding.com/ganbei/"
     },
     {
       "merchant": "Vmiss",
@@ -108,6 +114,18 @@
       "code": "RFC_HAPPY_80",
       "note": "2026 双旦特惠：全场月付循环 8 折 + 开机送圣诞盲盒（含 1TB 国际流量/$10 余额等）（截止 2027-01-03）",
       "url": "https://vpsding.com/rfchost/"
+    },
+    {
+      "merchant": "GoMami",
+      "code": "gomami365",
+      "note": "年付循环 8 折优惠（续费同价，覆盖港/日/新/美西常规系列）（长期/循环）",
+      "url": "https://vpsding.com/gomami/"
+    },
+    {
+      "merchant": "GoMami",
+      "code": "Hi,LAX",
+      "note": "LAX.Pulse 洛杉矶三网优化系列月付首发 8 折循环优惠（长期/循环）",
+      "url": "https://vpsding.com/gomami/"
     }
   ]
 }
