@@ -1,8 +1,8 @@
 {
   "source": "VPS叮 (https://vpsding.com/coupons/)",
   "mcp_endpoint": "https://vpsding.com/mcp",
-  "updated_date": "2027-01-01",
-  "active_code_count": 19,
+  "updated_date": "2027-01-02",
+  "active_code_count": 21,
   "expired_warnings": [
     {
       "merchant": "搬瓦工 BandwagonHost",
@@ -13,6 +13,24 @@
     }
   ],
   "coupons": [
+    {
+      "merchant": "PanStar",
+      "code": "usdc3290",
+      "note": "LAX Premium DC2 循环 9 折（年付叠加 10 个月计价折后 7.5 折）；先到官网活动页领取（长期/循环）",
+      "url": "https://vpsding.com/panstar/"
+    },
+    {
+      "merchant": "PanStar",
+      "code": "usdc3285",
+      "note": "LAX Premium DC2 循环 8.5 折（年付叠加 10 个月计价折后约 7.08 折）；先到官网活动页领取（长期/循环）",
+      "url": "https://vpsding.com/panstar/"
+    },
+    {
+      "merchant": "PanStar",
+      "code": "uspdc21215",
+      "note": "LAX Premium 9 折循环，不限周期（年付叠加 10 个月计价折后约 $62.91/年）；需先到官网活动页领取，领取后 3 天内有效（长期/循环）",
+      "url": "https://vpsding.com/panstar/"
+    },
     {
       "merchant": "六六云 666Clouds",
       "code": "666NY80",
@@ -48,12 +66,6 @@
       "code": "10%OFF",
       "note": "全场通用 9 折（长期/循环）",
       "url": "https://vpsding.com/vmiss/"
-    },
-    {
-      "merchant": "PanStar",
-      "code": "uspdc21215",
-      "note": "LAX Premium 9 折循环，不限周期（年付叠加 10 个月计价折后约 $62.91/年）；需先到官网活动页领取，领取后 3 天内有效（长期/循环）",
-      "url": "https://vpsding.com/panstar/"
     },
     {
       "merchant": "ZoroCloud",

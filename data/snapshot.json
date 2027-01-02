@@ -1,16 +1,16 @@
 {
   "source": "VPS叮 (https://vpsding.com/)",
-  "updated_date": "2027-01-01",
+  "updated_date": "2027-01-02",
   "summary": {
     "merchants": 28,
-    "total_plans": 1166,
-    "in_stock_plans": 492,
-    "active_coupons": 19
+    "total_plans": 1169,
+    "in_stock_plans": 503,
+    "active_coupons": 21
   },
   "routes": {
     "CN2 GIA": {
       "title": "CN2 GIA 精品线路（电信优选）",
-      "in_stock": 62,
+      "in_stock": 34,
       "min_usd_month": "$4.49/月",
       "url": "https://vpsding.com/cn2-gia/"
     },
@@ -28,18 +28,18 @@
     },
     "ISP": {
       "title": "双 ISP 原生住宅家宽 VPS",
-      "in_stock": 101,
-      "min_usd_month": "$4.44/月",
+      "in_stock": 136,
+      "min_usd_month": "$3.11/月",
       "url": "https://vpsding.com/isp/"
     },
     "Under5": {
       "title": "月付 $5 以内高性价比低价 VPS",
-      "in_stock": 83,
+      "in_stock": 85,
       "min_usd_month": "$0.91/月",
       "url": "https://vpsding.com/cheap/"
     }
   },
-  "active_coupons_count": 19,
+  "active_coupons_count": 21,
   "endpoints": {
     "home": "https://vpsding.com/",
     "coupons": "https://vpsding.com/coupons/",
